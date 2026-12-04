@@ -46,7 +46,7 @@ DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Le Seigneur des anneaux
-DESCRIPTION:The Lord of the Rings\n(5.0)\n\nAventure\, Animation\, Fantasti
+DESCRIPTION:The Lord of the Rings\n(4.8)\n\nAventure\, Animation\, Fantasti
  que\n𝟮𝗵𝟭𝟮\n\nUnited States\n(English)\n𝗦𝗼𝗿𝘁𝗶
  𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 1 janvier 2020\n\n𝗥𝗲
  𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Ralph Bakshi\n𝗦𝗰𝗲𝗻𝗮
@@ -80,7 +80,7 @@ DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Changer l'Eau des Fleurs
-DESCRIPTION:Changer l'Eau des Fleurs\n(2.8 →︎)\n\nDrame\n𝟮𝗵𝟭
+DESCRIPTION:Changer l'Eau des Fleurs\n(2.7 →︎)\n\nDrame\n𝟮𝗵𝟭
  𝟴\n\nFrance\, Italy\, Belgium\n(French)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿
  𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 9 decembre 2026\n\n
  𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Jean-Pierre Jeunet\n𝗦
@@ -111,16 +111,48 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/nXCS8xCMx4VRIZV1L
 CATEGORIES:Drame
 END:VEVENT
 BEGIN:VEVENT
+UID:event-313369@calendrier-cine-fr
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:La La Land
+DESCRIPTION:La La Land\n(22.7 →︎)\n\nComédie\, Drame\, Romance\n𝟮
+ 𝗵𝟬𝟴\n\nUnited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵
+ 𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 25 janvier 2017\n\n𝗥𝗲𝗮𝗹
+ 𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Damien Chazelle\n𝗦𝗰𝗲𝗻𝗮𝗿
+ 𝗶𝗼 : Damien Chazelle\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
+ 𝗲 : Linus Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Summit E
+ ntertainment\, Gilbert Films\, Impostor Pictures\n\n𝗔𝗰𝘁𝗲𝘂
+ 𝗿𝘀 :\n- Ryan Gosling\n- Emma Stone\n- John Legend\n- Rosemarie DeWit
+ t\n- Finn Wittrock\n- Callie Hernandez\n- Sonoya Mizuno\n- Jessica Rothe\n
+ - Tom Everett Scott\n- Josh Pence\n- J.K. Simmons\n- Amiée Conn\n\n\nAu c
+ œur de Los Angeles\, une actrice en devenir prénommée Mia sert des caf
+ és entre deux auditions. De son côté\, Sebastian\, passionné de jazz\,
+  joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deu
+ x sont bien loin de la vie rêvée à laquelle ils aspirent… Le destin v
+ a réunir ces doux rêveurs\, mais leur coup de foudre résistera-t-il aux
+  tentations\, aux déceptions\, et à la vie trépidante d’Hollywood ?\n
+ \n\nAffiche : https://image.tmdb.org/t/p/w780/5KIj6aioW1UtUT1IV0qqW5iZbNH.
+ jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/313369\n\nSéance rel
+ evée sur AlloCiné.\nDonnées fournies par The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/5KIj6aioW1UtUT1IV0qqW5iZbNH.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/5KIj6aioW1UtUT1IV
+ 0qqW5iZbNH.jpg
+CATEGORIES:Comédie,Drame,Romance
+END:VEVENT
+BEGIN:VEVENT
 UID:event-36557@calendrier-cine-fr
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Casino Royale
-DESCRIPTION:Casino Royale\n(20.8)\n\nAventure\, Action\, Thriller\n𝟮𝗵
+DESCRIPTION:Casino Royale\n(19.9)\n\nAventure\, Action\, Thriller\n𝟮𝗵
  𝟭𝟴\n\nUnited Kingdom\, United States\n(English\, French)\n𝗦𝗼
  𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 22 novembre 20
  06\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Campbell\n𝗦
- 𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Paul Haggis\, Neal Purvis\n
+ 𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Neal Purvis\, Paul Haggis\n
  𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Phil Meheux\n𝗣𝗿
  𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Metro-Goldwyn-Mayer\, Columbia Pictures
  \, EON Productions\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel Craig\n- Ev
@@ -153,7 +185,7 @@ DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:I Play Rocky
-DESCRIPTION:I Play Rocky\n(26.4 ↓︎)\n\nDrame\, Histoire\n𝟮𝗵𝟬
+DESCRIPTION:I Play Rocky\n(25.3 ↓︎)\n\nDrame\, Histoire\n𝟮𝗵𝟬
  𝟴\n\nUnited States\, Australia\n(English\, Aymara)\n𝗔𝗩𝗣 - 𝘀
  𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 23 decembre 20
  26\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Peter Farrelly\n𝗦
@@ -210,62 +242,30 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/DsoJ7XN0SbfptkoLE
 CATEGORIES:Comédie,Romance
 END:VEVENT
 BEGIN:VEVENT
-UID:event-313369@calendrier-cine-fr
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:La La Land
-DESCRIPTION:La La Land\n(20.9 →︎)\n\nComédie\, Drame\, Romance\n𝟮
- 𝗵𝟬𝟴\n\nUnited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵
- 𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 25 janvier 2017\n\n𝗥𝗲𝗮𝗹
- 𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Damien Chazelle\n𝗦𝗰𝗲𝗻𝗮𝗿
- 𝗶𝗼 : Damien Chazelle\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
- 𝗲 : Linus Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Summit E
- ntertainment\, Gilbert Films\, Impostor Pictures\n\n𝗔𝗰𝘁𝗲𝘂
- 𝗿𝘀 :\n- Ryan Gosling\n- Emma Stone\n- John Legend\n- Rosemarie DeWit
- t\n- Finn Wittrock\n- Callie Hernandez\n- Sonoya Mizuno\n- Jessica Rothe\n
- - Tom Everett Scott\n- Josh Pence\n- J.K. Simmons\n- Amiée Conn\n\n\nAu c
- œur de Los Angeles\, une actrice en devenir prénommée Mia sert des caf
- és entre deux auditions. De son côté\, Sebastian\, passionné de jazz\,
-  joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deu
- x sont bien loin de la vie rêvée à laquelle ils aspirent… Le destin v
- a réunir ces doux rêveurs\, mais leur coup de foudre résistera-t-il aux
-  tentations\, aux déceptions\, et à la vie trépidante d’Hollywood ?\n
- \n\nAffiche : https://image.tmdb.org/t/p/w780/5KIj6aioW1UtUT1IV0qqW5iZbNH.
- jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/313369\n\nSéance rel
- evée sur AlloCiné.\nDonnées fournies par The Movie Database (TMDB)
-TRANSP:TRANSPARENT
-IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/5KIj6aioW1UtUT1IV0qqW5iZbNH.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/5KIj6aioW1UtUT1IV
- 0qqW5iZbNH.jpg
-CATEGORIES:Comédie,Drame,Romance
-END:VEVENT
-BEGIN:VEVENT
 UID:event-14645@calendrier-cine-fr
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Le père Noël est une ordure
-DESCRIPTION:Le père Noël est une ordure\n(2.3)\n\nComédie\n𝟭𝗵𝟯
+DESCRIPTION:Le père Noël est une ordure\n(2.2)\n\nComédie\n𝟭𝗵𝟯
  𝟬\n\nFrance\n(French)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼
  𝗿𝗶𝗾𝘂𝗲 : 8 novembre 2025\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
- 𝗲𝘂𝗿 : Jean-Marie Poiré\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Géra
- rd Jugnot\, Bruno Moynot\, Josiane Balasko\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿
- 𝗮𝗽𝗵𝗶𝗲 : Robert Alazraki\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶
- 𝗼𝗻 : Trinacra Films\, Films A2\, Les Films du Splendid\n\n𝗔𝗰
- 𝘁𝗲𝘂𝗿𝘀 :\n- Gérard Jugnot\n- Thierry Lhermitte\n- Anémone\
- n- Christian Clavier\n- Marie-Anne Chazel\n- Josiane Balasko\n- Bruno Moyn
- ot\n- Martin Lamotte\n- Jacques François\n- Michel Blanc\n- Jeannette Bat
- ti\n- Pierre Belot\n\n\nFélix représente mal le père Noël : il est sal
- e\, brutal\, vulgaire et il boit. Fatalement\, son amie Josette le quitte.
-  Elle trouve refuge à la permanence de SOS détresse tenue par ces 2 coin
- cés que sont Pierre et Thérèse. S'y croisent également un homosexuel d
- épressif\, Mme Musquin\, un émigré voisin et un pauvre réparateur d'as
- censeur…\n\n\nAffiche : https://image.tmdb.org/t/p/w780/xkTLoFbNpBPt5SyT
- Pqllw9F97YM.jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/14645\n\n
- Séance relevée sur AlloCiné.\nDonnées fournies par The Movie Database 
- (TMDB)
+ 𝗲𝘂𝗿 : Jean-Marie Poiré\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Marie
+ -Anne Chazel\, Christian Clavier\, Josiane Balasko\n𝗣𝗵𝗼𝘁𝗼
+ 𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Robert Alazraki\n𝗣𝗿𝗼𝗱𝘂𝗰
+ 𝘁𝗶𝗼𝗻 : Trinacra Films\, Films A2\, Les Films du Splendid\n\n
+ 𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Gérard Jugnot\n- Thierry Lhermitte\n- A
+ némone\n- Christian Clavier\n- Marie-Anne Chazel\n- Josiane Balasko\n- Br
+ uno Moynot\n- Martin Lamotte\n- Jacques François\n- Michel Blanc\n- Jeann
+ ette Batti\n- Pierre Belot\n\n\nFélix représente mal le père Noël : il
+  est sale\, brutal\, vulgaire et il boit. Fatalement\, son amie Josette le
+  quitte. Elle trouve refuge à la permanence de SOS détresse tenue par ce
+ s 2 coincés que sont Pierre et Thérèse. S'y croisent également un homo
+ sexuel dépressif\, Mme Musquin\, un émigré voisin et un pauvre réparat
+ eur d'ascenseur…\n\n\nAffiche : https://image.tmdb.org/t/p/w780/xkTLoFbN
+ pBPt5SyTPqllw9F97YM.jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/1
+ 4645\n\nSéance relevée sur AlloCiné.\nDonnées fournies par The Movie D
+ atabase (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/xkTLoFbNpBPt5SyTPqllw9F97YM.jpg
@@ -309,7 +309,7 @@ DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Angry Birds : La grande envolée
-DESCRIPTION:The Angry Birds Movie 3\n(12.5 ↗︎)\n\nAventure\, Animation\
+DESCRIPTION:The Angry Birds Movie 3\n(15.0 ↑︎)\n\nAventure\, Animation\
  , Comédie\, Familial\n𝟭𝗵𝟯𝟲\n\nFinland\, Japan\, United States
  \, India\, Hong Kong SAR China\, United Kingdom\n(English)\n𝗔𝗩𝗣 -
   𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 23 decemb
@@ -338,12 +338,12 @@ DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Quantum of Solace
-DESCRIPTION:Quantum of Solace\n(11.6)\n\nAventure\, Action\, Thriller\n𝟭
+DESCRIPTION:Quantum of Solace\n(11.3)\n\nAventure\, Action\, Thriller\n𝟭
  𝗵𝟰𝟳\n\nUnited Kingdom\, United States\n(English\, Spanish\, Itali
  an)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 3
  1 octobre 2008\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Marc Fors
- ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Neal Purvis\, Paul H
- aggis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
+ ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Paul Haggis\, Neal P
+ urvis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
  \, Josh Bleibtreu\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Producti
  ons\, Metro-Goldwyn-Mayer\, Columbia Pictures\n\n𝗔𝗰𝘁𝗲𝘂𝗿
  𝘀 :\n- Daniel Craig\n- Olga Kurylenko\n- Mathieu Amalric\n- Judi Dench\
@@ -378,7 +378,7 @@ DTSTAMP:20270112T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Taxi Driver
-DESCRIPTION:Taxi Driver\n(17.3)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
+DESCRIPTION:Taxi Driver\n(18.4)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
  d States\n(English\, Spanish)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 2 juin 1976\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Paul Sc
@@ -408,7 +408,7 @@ DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Skyfall
-DESCRIPTION:Skyfall\n(16.2)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Skyfall\n(16.6)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟯\n\nUnited Kingdom\, United States\n(English)\n𝗦𝗼𝗿𝘁𝗶
  𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 26 octobre 2012\n\n𝗥
  𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦𝗰𝗲𝗻
@@ -445,7 +445,7 @@ DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Les Affranchis
-DESCRIPTION:GoodFellas\n(22.1)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
+DESCRIPTION:GoodFellas\n(22.9)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
   States\n(English\, Italian)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 12 septembre 1990\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 :
@@ -480,7 +480,7 @@ DTSTAMP:20270121T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Spectre
-DESCRIPTION:Spectre\n(15.2)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Spectre\n(15.9)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟴\n\nUnited Kingdom\, United States\n(English\, French\, Spanish)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 10 novembr
  e 2015\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦
@@ -519,7 +519,7 @@ DTSTAMP:20270125T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Casino
-DESCRIPTION:Casino\n(10.7)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
+DESCRIPTION:Casino\n(11.0)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
  nited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿
  𝗶𝗾𝘂𝗲 : 13 mars 1996\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
  𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Martin Scor
@@ -553,7 +553,7 @@ DTSTAMP:20270128T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Les Infiltrés
-DESCRIPTION:The Departed\n(20.3)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
+DESCRIPTION:The Departed\n(19.4)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
  𝟭\n\nHong Kong SAR China\, United States\n(English\, Cantonese)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 29 novembr
  e 2006\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n
@@ -593,26 +593,26 @@ DTSTAMP:20270129T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Mourir peut attendre
-DESCRIPTION:No Time to Die\n(18.7)\n\nAction\, Thriller\, Aventure\n𝟮
+DESCRIPTION:No Time to Die\n(20.6)\n\nAction\, Thriller\, Aventure\n𝟮
  𝗵𝟰𝟯\n\nUnited Kingdom\, United States\n(English\, Russian\, Frenc
  h)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 6 
  octobre 2021\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Cary Joji F
  ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Phoebe Waller-Br
- idge\, Neal Purvis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Lin
- us Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Productions\, 
- Metro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel Craig\n- L
- éa Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- Ben Whishaw
- \n- Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Magnussen\n- 
- Christoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les services sec
- rets et coule des jours heureux en Jamaïque. Mais sa tranquillité est de
-  courte durée car son vieil ami Felix Leiter de la CIA débarque pour sol
- liciter son aide : il s'agit de sauver un scientifique qui vient d'être k
- idnappé. Mais la mission se révèle bien plus dangereuse que prévu et B
- ond se retrouve aux trousses d'un mystérieux ennemi détenant de redoutab
- les armes technologiques…\n\n\nAffiche : https://image.tmdb.org/t/p/w780
- /qseURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.themoviedb.or
- g/movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées fournies par T
- he Movie Database (TMDB)
+ idge\, Cary Joji Fukunaga\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
+ 𝗲 : Linus Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Prod
+ uctions\, Metro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel 
+ Craig\n- Léa Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- B
+ en Whishaw\n- Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Mag
+ nussen\n- Christoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les se
+ rvices secrets et coule des jours heureux en Jamaïque. Mais sa tranquilli
+ té est de courte durée car son vieil ami Felix Leiter de la CIA débarqu
+ e pour solliciter son aide : il s'agit de sauver un scientifique qui vient
+  d'être kidnappé. Mais la mission se révèle bien plus dangereuse que p
+ révu et Bond se retrouve aux trousses d'un mystérieux ennemi détenant d
+ e redoutables armes technologiques…\n\n\nAffiche : https://image.tmdb.or
+ g/t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.the
+ moviedb.org/movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées four
+ nies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg
@@ -626,7 +626,7 @@ DTSTAMP:20270204T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Shutter Island
-DESCRIPTION:Shutter Island\n(21.0)\n\nDrame\, Thriller\, Mystère\n𝟮𝗵
+DESCRIPTION:Shutter Island\n(21.7)\n\nDrame\, Thriller\, Mystère\n𝟮𝗵
  𝟭𝟴\n\nUnited States\n(English\, German)\n𝗦𝗼𝗿𝘁𝗶𝗲 
  𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 fevrier 2010\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮
