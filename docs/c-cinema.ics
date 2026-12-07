@@ -11,40 +11,12 @@ X-WR-CALDESC:Sorties en salles en France. Données fournies par The Movie D
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tmdb-1084728@calendrier-cine-fr
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Astérix : Le Royaume de Nubie
-DESCRIPTION:Astérix - Le Royaume de Nubie\n(8.7 ↑︎)\n\nAnimation\, Ave
- nture\, Comédie\, Familial\, Fantastique\n𝟭𝗵𝟮𝟲\n\nFrance\n(Fr
- ench)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Alexandre Heboyan\
- n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Alexandre de La Patellière\, Matthieu
-  Delaporte\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : SND\, M6 Films\, Su
- perprod Animation\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Christian Clavier\n
- - François-Xavier Demaison\n- Bernard Alane\n- Issa Doumbia\n- Eye Haïda
- ra\n- Élie Semoun\n- François de Brauer\n- Claudia Tagbo\n- Lucien Jean-
- Baptiste\n- Michaël Grégorio\n- Jérémie Covillault\n- Serge Papagalli\
- n\n\nQuand un élixir de jouvence tombe par erreur dans leur potion magiqu
- e\, les irréductibles gaulois sont transformés en enfants et Astérix et
-  Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'ant
- idote et sauver le village.\n\n\nAffiche : https://image.tmdb.org/t/p/w780
- /azWI4Py1Lgo99nKgrRRQK3g4rFZ.jpg\n\nFiche TMDB : https://www.themoviedb.or
- g/movie/1084728\n\nDonnées fournies par The Movie Database (TMDB)
-TRANSP:TRANSPARENT
-IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/azWI4Py1Lgo99nKgrRRQK3g4rFZ.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/azWI4Py1Lgo99nKgr
- RRQK3g4rFZ.jpg
-CATEGORIES:Animation,Aventure,Comédie,Familial,Fantastique
-END:VEVENT
-BEGIN:VEVENT
 UID:tmdb-1538497@calendrier-cine-fr
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Billie\, à la croisée des mondes
-DESCRIPTION:Hexed\n(77.7 ↑︎)\n\nAnimation\, Aventure\, Fantastique\, Fa
+DESCRIPTION:Hexed\n(75.3 ↑︎)\n\nAnimation\, Aventure\, Fantastique\, Fa
  milial\, Comédie\n𝟭𝗵𝟰𝟯\n\nUnited States\, Canada\n(English)\n
  \n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Jason Hand\, Fawn Vee
  rasunthorn\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Jared Bush\, Dana Ledoux Mi
@@ -73,7 +45,7 @@ DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Demain\, je tombe amoureux
-DESCRIPTION:Demain\, je tombe amoureux\n(1.9 ↑︎)\n\nComédie\n𝟭𝗵
+DESCRIPTION:Demain\, je tombe amoureux\n(2.1 ↑︎)\n\nComédie\n𝟭𝗵
  𝟰𝟳\n\nFrance\n(French)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂
  𝗿 : Martin Provost\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Martin Provost\n
  𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Guillaume Schiffman\n
@@ -104,7 +76,7 @@ DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Forty Love
-DESCRIPTION:Forty Love\n(3.2 ↗︎)\n\nDrame\, Romance\, Thriller\n𝟭
+DESCRIPTION:Forty Love\n(2.8 ↗︎)\n\nDrame\, Romance\, Thriller\n𝟭
  𝗵𝟯𝟰\n\nFrance\n(French\, English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
  𝘁𝗲𝘂𝗿 : Pierre-Ange Carlotti\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 
  : Pierre-Ange Carlotti\, Gaëlle Macé\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮
@@ -133,7 +105,7 @@ DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Le Sabre des gardiens
-DESCRIPTION:镖人：风起大漠 — Biao ren: Feng qi da mo\n(8.3 ↓︎)
+DESCRIPTION:镖人：风起大漠 — Biao ren: Feng qi da mo\n(8.9 ↓︎)
  \n\nAction\, Aventure\n𝟮𝗵𝟬𝟲\n\nChina\n(Chinese)\n\n𝗥𝗲
  𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Yuen Woo-ping\n𝗦𝗰𝗲𝗻𝗮
  𝗿𝗶𝗼 : Su Chaobin\, 杨子\, 俞白眉\n𝗣𝗵𝗼𝘁𝗼𝗴
@@ -191,7 +163,7 @@ DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Paper Tiger
-DESCRIPTION:Paper Tiger\n(17.5 ↓︎)\n\nCrime\, Drame\, Thriller\n𝟭
+DESCRIPTION:Paper Tiger\n(18.8 ↓︎)\n\nCrime\, Drame\, Thriller\n𝟭
  𝗵𝟱𝟱\n\nUnited States\, Brazil\, Italy\, France\, Cyprus\, United 
  Kingdom\, Qatar\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿
   : James Gray\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : James Gray\n𝗣𝗵𝗼
@@ -220,7 +192,7 @@ DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Un bon petit soldat
-DESCRIPTION:Un bon petit soldat\n(2.0 ↗︎)\n\nDrame\n𝟭𝗵𝟰𝟮\n\
+DESCRIPTION:Un bon petit soldat\n(1.5 →︎)\n\nDrame\n𝟭𝗵𝟰𝟮\n\
  nFrance\n(French)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Stéph
  ane Brizé\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Stéphane Brizé\, Coralie 
  Amédéo\, Olivier Gorce\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲
@@ -251,7 +223,7 @@ DTSTAMP:20261126T000000Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Mon beau-père\, ma belle-fille et moi
-DESCRIPTION:Focker In-Law\n(51.4 ↑︎)\n\nComédie\, Romance\n𝟭𝗵
+DESCRIPTION:Focker In-Law\n(53.2 ↑︎)\n\nComédie\, Romance\n𝟭𝗵
  𝟰𝟱\n\nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿 : John Hamburg\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : John Hambu
  rg\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Barry Peterson\n
@@ -278,7 +250,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:You Can See Everything
-DESCRIPTION:You Can See Everything\n(100.5 ↑︎)\n\nDocumentaire\n𝟮
+DESCRIPTION:You Can See Everything\n(102.0 ↑︎)\n\nDocumentaire\n𝟮
  𝗵𝟱𝟱\n\nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
  𝘁𝗲𝘂𝗿𝘀 : Nathan Fielder\, Lance Oppenheim\n𝗣𝗵𝗼𝘁
  𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : David Bolen\n𝗣𝗿𝗼𝗱𝘂𝗰
@@ -307,12 +279,40 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/hzRa2W9PIZkAwuijl
 CATEGORIES:Documentaire
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1084728@calendrier-cine-fr
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Astérix : Le Royaume de Nubie
+DESCRIPTION:Astérix - Le Royaume de Nubie\n(9.5 ↑︎)\n\nAnimation\, Ave
+ nture\, Comédie\, Familial\, Fantastique\n𝟭𝗵𝟮𝟲\n\nFrance\n(Fr
+ ench)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Alexandre Heboyan\
+ n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Alexandre de La Patellière\, Matthieu
+  Delaporte\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : SND\, M6 Films\, Su
+ perprod Animation\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Christian Clavier\n
+ - François-Xavier Demaison\n- Bernard Alane\n- Issa Doumbia\n- Eye Haïda
+ ra\n- Élie Semoun\n- François de Brauer\n- Claudia Tagbo\n- Lucien Jean-
+ Baptiste\n- Michaël Grégorio\n- Jérémie Covillault\n- Serge Papagalli\
+ n\n\nQuand un élixir de jouvence tombe par erreur dans leur potion magiqu
+ e\, les irréductibles gaulois sont transformés en enfants et Astérix et
+  Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'ant
+ idote et sauver le village.\n\n\nAffiche : https://image.tmdb.org/t/p/w780
+ /azWI4Py1Lgo99nKgrRRQK3g4rFZ.jpg\n\nFiche TMDB : https://www.themoviedb.or
+ g/movie/1084728\n\nDonnées fournies par The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/azWI4Py1Lgo99nKgrRRQK3g4rFZ.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/azWI4Py1Lgo99nKgr
+ RRQK3g4rFZ.jpg
+CATEGORIES:Animation,Aventure,Comédie,Familial,Fantastique
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1452168@calendrier-cine-fr
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Behemoth!
-DESCRIPTION:Behemoth!\n(23.7 ↑︎)\n\nMusique\, Drame\n𝟮𝗵𝟬𝟳\n
+DESCRIPTION:Behemoth!\n(23.5 ↑︎)\n\nMusique\, Drame\n𝟮𝗵𝟬𝟳\n
  \nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿
   : Tony Gilroy\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Tony Gilroy\n𝗣𝗵
  𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Damián García\n𝗣𝗿𝗼
@@ -320,12 +320,12 @@ DESCRIPTION:Behemoth!\n(23.7 ↑︎)\n\nMusique\, Drame\n𝟮𝗵𝟬𝟳\n
  𝘂𝗿𝘀 :\n- Pedro Pascal\n- Olivia Wilde\n- Eva Victor\n- Will Arnet
  t\n- Hank Azaria\n- Alexa Swinton\n- Kaya Ralls\n- Erik Griffin\n- JoBeth 
  Williams\n- Margarita Levieva\n- Matthew Lillard\n- Alia Shawkat\n\n\nViol
- oncelliste de talent\, Alex Serian (Pedro Pascal) rentre chez lui à Los A
- ngeles après vingt ans de tournée. La musique\, fil conducteur et passio
- n dévorante de son existence\, entraîne alors Alex dans une aventure qui
-  le transformera à jamais.\n\n\nAffiche : https://image.tmdb.org/t/p/w780
- /lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg\n\nFiche TMDB : https://www.themoviedb.or
- g/movie/1452168\n\nDonnées fournies par The Movie Database (TMDB)
+ oncelliste de talent\, Alex Serian rentre chez lui à Los Angeles après v
+ ingt ans de tournée. La musique\, fil conducteur et passion dévorante de
+  son existence\, entraîne alors Alex dans une aventure qui le transformer
+ a à jamais.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/lGh0RY9yRkSBm4
+ H7xNmfUyQzpKe.jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/1452168
+ \n\nDonnées fournies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg
@@ -367,7 +367,7 @@ DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Du fioul dans les artères
-DESCRIPTION:Du fioul dans les artères\n(2.0 ↘︎)\n\nDrame\n𝟭𝗵𝟯
+DESCRIPTION:Du fioul dans les artères\n(1.9 →︎)\n\nDrame\n𝟭𝗵𝟯
  𝟭\n\nFrance\, Poland\n(French\, English\, Polish)\n\n𝗥𝗲𝗮𝗹
  𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Pierre le Gall\n𝗦𝗰𝗲𝗻𝗮𝗿
  𝗶𝗼 : Pierre le Gall\, Camille Perton\, Martin Drouot\n𝗣𝗵𝗼
@@ -398,7 +398,7 @@ DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Fatherland
-DESCRIPTION:Fatherland\n(14.7 ↓︎)\n\nDrame\, Histoire\n𝟭𝗵𝟮𝟮
+DESCRIPTION:Fatherland\n(15.8 ↓︎)\n\nDrame\, Histoire\n𝟭𝗵𝟮𝟮
  \n\nPoland\, Germany\, France\, Italy\, United Kingdom\n(Polish\, German\,
   English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Paweł Pawliko
  wski\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Paweł Pawlikowski\, Hendrik Hand
@@ -431,7 +431,7 @@ DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Un peu avant minuit
-DESCRIPTION:Un peu avant minuit\n(2.6 ↑︎)\n\nDrame\n𝟭𝗵𝟰𝟳\n\
+DESCRIPTION:Un peu avant minuit\n(2.8 ↑︎)\n\nDrame\n𝟭𝗵𝟰𝟳\n\
  nFrance\n(French)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Nicola
  s Pariser\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Nicolas Pariser\n𝗣𝗵
  𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Julia Mingo\n𝗣𝗿𝗼𝗱
@@ -462,14 +462,14 @@ DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Violent Night 2
-DESCRIPTION:Violent Night 2\n(55.3 ↑︎)\n\nAction\, Comédie\n𝟭𝗵
+DESCRIPTION:Violent Night 2\n(57.6 ↑︎)\n\nAction\, Comédie\n𝟭𝗵
  𝟱𝟬\n\nUnited States\n(English\, German)\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Tommy Wirkola\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : P
  at Casey\, Josh Miller\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 :
   Matthew Weston\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : 87North Produc
  tions\, Universal Pictures\, Original Pictures\n\n𝗔𝗰𝘁𝗲𝘂𝗿
- 𝘀 :\n- David Harbour\n- Kristen Bell\n- Daniela Melchior\n- Jared Harri
- s\n- Joe Pantoliano\n- Maxwell Friedman\n- Andrew Bachelor\n- Maggie Rober
+ 𝘀 :\n- David Harbour\n- Jared Harris\n- Daniela Melchior\n- Kristen Bel
+ l\n- Joe Pantoliano\n- Maxwell Friedman\n- Andrew Bachelor\n- Maggie Rober
  tson\n- Ashton Cressman\n- Sarah Luby\n- David Lawrence Brown\n- Adam Hurt
  ig\n\n\nCoupé du pôle Nord et coincé dans le centre commercial délabr
  é de Silver Bell dans le New Jersey\, un père Noël toujours aussi blas
@@ -493,19 +493,19 @@ DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:2 Aile Arasında
-DESCRIPTION:Between 2 Families\n(240.0)\n\nComédie\n𝟮𝗵𝟭𝟳\n\nTu
+DESCRIPTION:Between 2 Families\n(367.5)\n\nComédie\n𝟮𝗵𝟭𝟳\n\nTu
  rkey\n(Turkish)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Ozan Aç
  ıktan\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Gülse Birsel\n𝗣𝗵𝗼𝘁
  𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Yon Thomas\n𝗣𝗿𝗼𝗱𝘂𝗰
  𝘁𝗶𝗼𝗻 : BKM\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Engin Günayd
  ın\n- Demet Evgar\n- Erdal Özyağcılar\n- Devrim Yakut\n- Fatih Artman\
  n- Su Kutlu\n- Ayta Sözeri\n- Derya Karadaş\n- Gülse Birsel\n- Şevket 
- Çoruh\n- Devin Özgür Çınar\n- Deniz Hamzaoğlu\n\n\n(synopsis non enc
- ore traduit sur TMDB)\nTwo families who first crossed paths amid the chaos
-  of a wedding years ago find themselves caught up in chaos once again.\n\n
- \nAffiche : https://image.tmdb.org/t/p/w780/yxN4HqPSZxXcThktZNHd7zdInuM.jp
- g\n\nFiche TMDB : https://www.themoviedb.org/movie/1301248\n\nDonnées fou
- rnies par The Movie Database (TMDB)
+ Çoruh\n- Devin Özgür Çınar\n- Deniz Hamzaoğlu\n\n\nDes années aprè
+ s s’être rencontrées pour la première fois dans le tumulte d’un mar
+ iage\, deux familles se retrouvent de nouveau au cœur du chaos.\n\n\nAffi
+ che : https://image.tmdb.org/t/p/w780/yxN4HqPSZxXcThktZNHd7zdInuM.jpg\n\nF
+ iche TMDB : https://www.themoviedb.org/movie/1301248\n\nDonnées fournies 
+ par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/yxN4HqPSZxXcThktZNHd7zdInuM.jpg
@@ -522,10 +522,10 @@ SUMMARY:Puella Magi Madoka Magica Le Film - La Nuit de Walpurgis : Ressusci
  tée
 DESCRIPTION:劇場版 魔法少女まどか☆マギカ〈ワルプルギ
  スの廻天〉 — Gekijōban Mahō Shōjo Madoka☆Magica: Walpurgis no 
- Kaiten\n(10.5)\n\nAnimation\, Drame\, Mystère\, Fantastique\n𝟮𝗵\n\n
- Japan\n(Japanese)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : 
- 宮本幸裕\, 新房昭之\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : 虚淵玄\
- n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : 会津孝幸\n𝗣𝗿
+ Kaiten\n(9.5)\n\nAnimation\, Drame\, Mystère\, Fantastique\n𝟮𝗵\n\nJ
+ apan\n(Japanese)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : 宮
+ 本幸裕\, 新房昭之\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : 虚淵玄\n
+ 𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : 会津孝幸\n𝗣𝗿
  𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : SHAFT\, Aniplex\n\n𝗔𝗰𝘁𝗲𝘂
  𝗿𝘀 :\n- Aoi Yūki\n- Chiwa Saitō\n- Eri Kitamura\n- 野中藍\n- 
  水橋かおり\n- 阿澄佳奈\n- 加藤英美里\n- Shion Wakayama\n- 
@@ -550,7 +550,7 @@ DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Changer l'Eau des Fleurs
-DESCRIPTION:Changer l'Eau des Fleurs\n(3.2 ↗︎)\n\nDrame\n𝟮𝗵𝟭
+DESCRIPTION:Changer l'Eau des Fleurs\n(3.9 ↑︎)\n\nDrame\n𝟮𝗵𝟭
  𝟴\n\nFrance\, Italy\, Belgium\n(French)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
  𝘁𝗲𝘂𝗿 : Jean-Pierre Jeunet\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : 
  Jean-Pierre Jeunet\, Guillaume Laurant\, Valérie Perrin\n𝗣𝗵𝗼𝘁
@@ -584,7 +584,7 @@ DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Hot Spot
-DESCRIPTION:Hot Spot\n(3.7 ↓︎)\n\nScience-Fiction\, Action\, Crime\, Fa
+DESCRIPTION:Hot Spot\n(4.0 ↓︎)\n\nScience-Fiction\, Action\, Crime\, Fa
  ntastique\, Thriller\n𝟭𝗵𝟰𝟭\n\nPoland\, Greece\, Sweden\, Cypru
  s\n(English\, French\, Polish)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂
  𝗿 : Agnieszka Smoczyńska\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Bo
@@ -612,7 +612,7 @@ DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:La La Land
-DESCRIPTION:La La Land\n(25.3 ↗︎)\n\nComédie\, Drame\, Romance\n𝟮
+DESCRIPTION:La La Land\n(26.9 ↗︎)\n\nComédie\, Drame\, Romance\n𝟮
  𝗵𝟬𝟴\n\nUnited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵
  𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 25 janvier 2017\n\n𝗥𝗲𝗮𝗹
  𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Damien Chazelle\n𝗦𝗰𝗲𝗻𝗮𝗿
@@ -644,11 +644,11 @@ DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Le Chat Chapeauté
-DESCRIPTION:The Cat in the Hat\n(26.7 ↓︎)\n\nAnimation\, Fantastique\, 
+DESCRIPTION:The Cat in the Hat\n(28.1 ↓︎)\n\nAnimation\, Fantastique\, 
  Aventure\, Familial\, Comédie\n𝟭𝗵𝟰𝟴\n\nUnited Kingdom\, Unite
  d States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : 
- Erica Rivinoja\, Alessandro Carloni\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Al
- essandro Carloni\, Erica Rivinoja\, Caroline Goddard\n𝗣𝗿𝗼𝗱𝘂
+ Erica Rivinoja\, Alessandro Carloni\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Er
+ ica Rivinoja\, Alessandro Carloni\, Caroline Goddard\n𝗣𝗿𝗼𝗱𝘂
  𝗰𝘁𝗶𝗼𝗻 : DNEG\, Dr. Seuss Enterprises\, Warner Bros. Picture
  s Animation\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Bill Hader\n- Xochitl Gom
  ez\n- Tiago Martinez\n- Matt Berry\n- Quinta Brunson\n- Bowen Yang\n- Amer
@@ -672,7 +672,7 @@ DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Mariage au goût d'orange
-DESCRIPTION:Mariage au goût d'orange\n(1.6 ↑︎)\n\nDrame\, Comédie\n
+DESCRIPTION:Mariage au goût d'orange\n(1.9 ↑︎)\n\nDrame\, Comédie\n
  𝟭𝗵𝟱𝟱\n\nFrance\n(French)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿 : Christophe Honoré\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Chri
  stophe Honoré\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Jeanne 
@@ -703,7 +703,7 @@ DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Nina Roza
-DESCRIPTION:Nina Roza\n(1.3)\n\nDrame\n𝟭𝗵𝟰𝟯\n\nCanada\, Bulgari
+DESCRIPTION:Nina Roza\n(1.2)\n\nDrame\n𝟭𝗵𝟰𝟯\n\nCanada\, Bulgari
  a\, Italy\, Belgium\n(French\, Bulgarian\, English)\n\n𝗥𝗲𝗮𝗹
  𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Geneviève Dulude-De Celles\n𝗦𝗰𝗲
  𝗻𝗮𝗿𝗶𝗼 : Geneviève Dulude-De Celles\n𝗣𝗵𝗼𝘁𝗼
@@ -734,7 +734,7 @@ DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Wildwood : La prophétie de la forêt
-DESCRIPTION:Wildwood\n(40.3 ↓︎)\n\nAnimation\, Aventure\, Fantastique\n
+DESCRIPTION:Wildwood\n(44.9 ↓︎)\n\nAnimation\, Aventure\, Fantastique\n
  𝟮𝗵𝟭𝟮\n\nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Travis Knight\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : C
  hris Butler\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Caleb Desc
@@ -794,7 +794,7 @@ DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers : Doomsday
-DESCRIPTION:Avengers: Doomsday\n(307.1 ↑︎)\n\nScience-Fiction\, Action\
+DESCRIPTION:Avengers: Doomsday\n(314.6 ↑︎)\n\nScience-Fiction\, Action\
  , Aventure\n𝟮𝗵𝟰𝟱\n\nUnited States\n(English)\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Joe Russo\, Anthony Russo\n𝗦𝗰
  𝗲𝗻𝗮𝗿𝗶𝗼 : Stephen McFeely\, Michael Waldron\n𝗣𝗵𝗼
@@ -824,7 +824,7 @@ DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Carmen\, l’oiseau rebelle
-DESCRIPTION:Carmen\, l'oiseau rebelle\n(1.5 ↘︎)\n\nAnimation\, Musique\
+DESCRIPTION:Carmen\, l'oiseau rebelle\n(1.6 ↘︎)\n\nAnimation\, Musique\
  , Drame\, Aventure\n𝟭𝗵𝟯𝟬\n\nFinland\, France\, Spain\n(French)
  \n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sébastien Laudenbach\n
  𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Santiago Otheguy\, Sébastien Laudenbac
@@ -851,8 +851,8 @@ DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Dune : Troisième partie
-DESCRIPTION:Dune: Part Three\n(99.7 ↑︎)\n\nScience-Fiction\, Aventure\n
- 𝟮𝗵𝟯𝟬\n\nUnited States\, United Arab Emirates\n(English)\n\n
+DESCRIPTION:Dune: Part Three\n(106.5 ↑︎)\n\nScience-Fiction\, Aventure\
+ n𝟮𝗵𝟯𝟬\n\nUnited States\, United Arab Emirates\n(English)\n\n
  𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Denis Villeneuve\n𝗦𝗰
  𝗲𝗻𝗮𝗿𝗶𝗼 : Denis Villeneuve\, Brian K. Vaughan\n𝗣𝗵
  𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Linus Sandgren\n𝗣𝗿𝗼
@@ -879,7 +879,7 @@ DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:La bola negra
-DESCRIPTION:La bola negra\n(42.7 ↓︎)\n\nDrame\, Guerre\n𝟮𝗵𝟯
+DESCRIPTION:La bola negra\n(42.8 ↓︎)\n\nDrame\, Guerre\n𝟮𝗵𝟯
  𝟱\n\nSpain\, France\n(Spanish\, English\, Italian)\n\n𝗥𝗲𝗮𝗹
  𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Javier Ambrossi\, Javier Calvo\n𝗦
  𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Javier Ambrossi\, Javier Calvo\, Alberto Co
@@ -935,7 +935,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Angry Birds : La grande envolée
-DESCRIPTION:The Angry Birds Movie 3\n(17.2 ↑︎)\n\nAventure\, Animation\
+DESCRIPTION:The Angry Birds Movie 3\n(18.6 ↑︎)\n\nAventure\, Animation\
  , Comédie\, Familial\, Science-Fiction\n𝟭𝗵𝟯𝟲\n\nFinland\, Jap
  an\, United States\, India\, Hong Kong SAR China\, United Kingdom\n(Englis
  h)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : John Rice\n𝗦𝗰
@@ -962,7 +962,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:I Play Rocky
-DESCRIPTION:I Play Rocky\n(26.6 ↓︎)\n\nDrame\, Histoire\n𝟮𝗵𝟬
+DESCRIPTION:I Play Rocky\n(29.7 ↓︎)\n\nDrame\, Histoire\n𝟮𝗵𝟬
  𝟴\n\nUnited States\, Australia\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Peter Farrelly\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : 
  Peter Gamble\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Sean Port
@@ -970,20 +970,22 @@ DESCRIPTION:I Play Rocky\n(26.6 ↓︎)\n\nDrame\, Histoire\n𝟮𝗵𝟬
  uctions\, Fireside Films\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Anthony Ippo
  lito\n- AnnaSophia Robb\n- P.J. Byrne\n- Toby Kebbell\n- Jay Duplass\n- Tr
  acy Letts\n- Matt Dillon\n- Stephan James\n- Kiki Seto\n- Robert Morgan\n-
-  Saul Stein\n- Trevor St. John\n\n\nUn acteur en difficulté avec un visag
- e partiellement paralysé et un trouble de l’élocution écrit un scéna
- rio qu’un grand studio de cinéma veut acheter. Mais l’acteur refuse d
- e le vendre à moins de pouvoir jouer le rôle principal. Refusant une off
- re d’argent qui pourrait changer sa vie\, il travaille pour des centimes
-  afin que le film soit réalisé avec lui dans le rôle principal.\n\n\nAf
- fiche : https://image.tmdb.org/t/p/w780/sPID7NqwpNdSAEMhazCvidxxeNo.jpg\n\
- nFiche TMDB : https://www.themoviedb.org/movie/1286656\n\nDonnées fournie
- s par The Movie Database (TMDB)
+  Saul Stein\n- Trevor St. John\n\n\nL'incroyable histoire vraie d'un acteu
+ r inconnu\, animé par une conviction inébranlable : il n'était pas seul
+ ement destiné à écrire Rocky\, il était destiné à être Rocky Balboa
+ .Après avoir écrit le scénario de Rocky\, Sylvester Stallone fait le pa
+ ri le plus risqué de sa vie en misant tout sur lui-même. Il tient bon fa
+ ce à des obstacles insurmontables et refuse de transiger sur un point ess
+ entiel : il incarnera le rôle principal. Son audace\, sa détermination e
+ t sa persévérance seront à l'origine de l'un des films les plus inspira
+ nts de tous les temps.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/kFR4
+ ItqqxZM39agxutDU8GJjBLe.jpg\n\nFiche TMDB : https://www.themoviedb.org/mov
+ ie/1286656\n\nDonnées fournies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/sPID7NqwpNdSAEMhazCvidxxeNo.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/sPID7NqwpNdSAEMha
- zCvidxxeNo.jpg
+ t/p/w780/kFR4ItqqxZM39agxutDU8GJjBLe.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/kFR4ItqqxZM39agxu
+ tDU8GJjBLe.jpg
 CATEGORIES:Drame,Histoire
 END:VEVENT
 BEGIN:VEVENT
@@ -992,7 +994,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji : Bienvenue dans notre Monde
-DESCRIPTION:Jumanji: Open World\n(24.2 ↑︎)\n\nAventure\, Comédie\, Fan
+DESCRIPTION:Jumanji: Open World\n(27.5 ↑︎)\n\nAventure\, Comédie\, Fan
  tastique\n𝟮𝗵𝟬𝟭\n\nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹
  𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Jake Kasdan\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶
  𝗼 : Jeff Pinkner\, Scott Rosenberg\, Jake Kasdan\n𝗣𝗵𝗼𝘁𝗼
@@ -1023,7 +1025,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Roma Elastica
-DESCRIPTION:Roma Elastica\n(1.3 ↓︎)\n\nDrame\, Comédie\, Horreur\, Thr
+DESCRIPTION:Roma Elastica\n(1.5 ↓︎)\n\nDrame\, Comédie\, Horreur\, Thr
  iller\n𝟭𝗵𝟰𝟳\n\nFrance\, Italy\n(French\, English\, Italian)\n\
  n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Bertrand Mandico\n𝗦𝗰
  𝗲𝗻𝗮𝗿𝗶𝗼 : Bertrand Mandico\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿
@@ -1047,12 +1049,77 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/oLHoTyRtVUkWMyacn
 CATEGORIES:Drame,Comédie,Horreur,Thriller
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1499546@calendrier-cine-fr
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Les Cœurs affamés
+DESCRIPTION:Succederà questa notte\n(3.5)\n\nDrame\, Romance\, Comédie\n
+ 𝟭𝗵𝟰𝟯\n\nItaly\, Spain\, France\n(Italian\, English\, French)\n
+ \n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Nanni Moretti\n𝗦𝗰
+ 𝗲𝗻𝗮𝗿𝗶𝗼 : Nanni Moretti\, Valia Santella\, Federica Pontr
+ emoli\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Francesco Di Gia
+ como\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Sacher Film\, Fandango\, 
+ RAI Cinema\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Louis Garrel\n- Jasmine Tr
+ inca\n- Angela Finocchiaro\n- Elena Lietti\n- Antonio De Matteo\n- Andrea 
+ Lattanzi\n- Hippolyte Girardot\n- Elisabetta Traversa\n- Nanni Moretti\n- 
+ Melina Åkerman Kvie\n- Leonardo Callegaro\n- Pietro Ragusa\n\n\nÀ Oslo\,
+  Thea et Matteo attendent la naissance de leur bébé. Pendant ce temps\, 
+ à Mumbai\, Carlo demande Greta en mariage en public. Sept ans plus tard\,
+  à Rome\, Matteo joue au tennis lorsque Greta arrive pour un match\, vêt
+ ue en mariée. Pour lui\, c'est le coup de foudre\, mais elle vient de se 
+ marier. La vie continue et Matteo ne peut pas oublier Greta. Sept ans plus
+  tard\, ils se rencontrent à nouveau par hasard. Ils sont tous deux mari
+ és et ont des enfants d'unions précédentes. L'amour les réunit toujour
+ s au pire moment. Librement inspiré du recueil de nouvelles "Legami" d'Es
+ hkol Nevo.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/z4WYphWimZ6bjWna
+ HBRKXeggSp6.jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/1499546\n
+ \nDonnées fournies par The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/z4WYphWimZ6bjWnaH
+ BRKXeggSp6.jpg
+CATEGORIES:Drame,Romance,Comédie
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1737842@calendrier-cine-fr
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Les Filles d'Abraham
+DESCRIPTION:Les Filles d'Abraham\n(1.2)\n\nDrame\n𝟭𝗵𝟯𝟯\n\nFranc
+ e\, Morocco\, Germany\n(French\, Arabic)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
+ 𝘁𝗲𝘂𝗿 : Hanaël El Yousfi\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : H
+ anaël El Yousfi\, Raphaël Chevènement\, Mia Grace Brown\n𝗣𝗵𝗼
+ 𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Fabien Faure\n𝗣𝗿𝗼𝗱𝘂
+ 𝗰𝘁𝗶𝗼𝗻 : CG Cinéma\, France 2 Cinéma\, Rif Film\n\n𝗔
+ 𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Melissa Guers\n- Ava Baya\n- Gabrielle Cohen
+ \n- Bilel Chegrani\n- Syrus Shahidi\n- جليلة التلمسي\n- Younes
+  Bouab\n- Hiba Bennani\n- Bryan Stora\n- Vanessa Liautey\n- Michel Mimran\
+ n\n\nAprès plusieurs années de rupture\, Myriam\, jeune femme de culture
+  musulmane qui grandit à Marseille\, renoue durant les vacances d’été
+  avec Eva\, issue d’une famille juive. Ensemble\, elles vivent leur jeun
+ esse hors des cadres imposés. Mais cet été d’insouciance se fissure l
+ orsqu’un drame bouleverse l’équilibre de leur cercle social et famili
+ al\, et bientôt\, leurs propres destins.\n\n\nAffiche : https://image.tmd
+ b.org/t/p/w780/7fevazXXRQcCMmURid0cqDVKpj6.jpg\n\nFiche TMDB : https://www
+ .themoviedb.org/movie/1737842\n\nDonnées fournies par The Movie Database 
+ (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/7fevazXXRQcCMmURid0cqDVKpj6.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/7fevazXXRQcCMmURi
+ d0cqDVKpj6.jpg
+CATEGORIES:Drame
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1458099@calendrier-cine-fr
 DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:The Last Pickpocket in New-York
-DESCRIPTION:The Only Living Pickpocket in New York\n(7.3 ↓︎)\n\nCrime\,
+DESCRIPTION:The Only Living Pickpocket in New York\n(9.6 ↓︎)\n\nCrime\,
   Drame\, Thriller\n𝟭𝗵𝟮𝟴\n\nUnited States\n(English)\n\n𝗥
  𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Noah Segan\n𝗦𝗰𝗲𝗻
  𝗮𝗿𝗶𝗼 : Noah Segan\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵
@@ -1081,7 +1148,7 @@ DTSTAMP:20270106T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Tabloïd
-DESCRIPTION:Ink\n(6.5 ↑︎)\n\nDrame\, Histoire\n𝟭𝗵𝟱𝟲\n\nUnit
+DESCRIPTION:Ink\n(8.2 ↑︎)\n\nDrame\, Histoire\n𝟭𝗵𝟱𝟲\n\nUnit
  ed Kingdom\, United States\, France\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Danny Boyle\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Jam
  es Graham\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Alwin H. Kü
@@ -1109,25 +1176,25 @@ DTSTAMP:20270106T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Werwulf
-DESCRIPTION:Werwulf\n(14.7 ↑︎)\n\nHorreur\, Fantastique\n𝟮𝗵\n\nUn
- ited Kingdom\, United States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
- 𝘁𝗲𝘂𝗿 : Robert Eggers\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Rober
- t Eggers\, Sjón\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Jarin
-  Blaschke\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Working Title\, Maid
- en Voyage Pictures\, Focus Features\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- A
- aron Taylor-Johnson\n- Lily-Rose Depp\n- Willem Dafoe\n- Bodhi Rae Breathn
- ach\n- Ralph Ineson\n- Vidal Arzoni\n- Ned Dennehy\n- Jack Morris\n- Jan B
- ijvoet\n- Valeriia Karaman\n- Kate Dickie\n- Joss Carter\n\n\nUn récit po
- ignant de dévouement\, de damnation et du diable qui sommeille en soi.\n\
- n\nAffiche : https://image.tmdb.org/t/p/w780/aksIcsrJ3GpmdZOSCc7agbtcFqX.j
- pg\n\nFiche TMDB : https://www.themoviedb.org/movie/1421903\n\nDonnées fo
- urnies par The Movie Database (TMDB)
+DESCRIPTION:Werwulf\n(17.3 ↑︎)\n\nHorreur\, Drame\n𝟮𝗵\n\nUnited K
+ ingdom\, United States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
+ 𝘂𝗿 : Robert Eggers\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Eggers
+ \, Sjón\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Jarin Blaschk
+ e\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Working Title\, Maiden Voyag
+ e Pictures\, Focus Features\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Aaron Tay
+ lor-Johnson\n- Lily-Rose Depp\n- Willem Dafoe\n- Bodhi Rae Breathnach\n- R
+ alph Ineson\n- Vidal Arzoni\n- Ned Dennehy\n- Jack Morris\n- Jan Bijvoet\n
+ - Valeriia Karaman\n- Kate Dickie\n- Joss Carter\n\n\nUn récit poignant d
+ e dévouement\, de damnation et du diable qui sommeille en soi.\n\n\nAffic
+ he : https://image.tmdb.org/t/p/w780/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg\n\nFi
+ che TMDB : https://www.themoviedb.org/movie/1421903\n\nDonnées fournies p
+ ar The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg
 ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/aksIcsrJ3GpmdZOSC
  c7agbtcFqX.jpg
-CATEGORIES:Horreur,Fantastique
+CATEGORIES:Horreur,Drame
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1408207@calendrier-cine-fr
@@ -1135,7 +1202,7 @@ DTSTAMP:20270113T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Année Zéro
-DESCRIPTION:Zero A.D.: The Birth of Christ\n(10.2 ↑︎)\n\nDrame\, Thrill
+DESCRIPTION:Zero A.D.: The Birth of Christ\n(11.6 ↑︎)\n\nDrame\, Thrill
  er\n𝟭𝗵𝟱𝟱\n\nUnited States\, Morocco\n(English)\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Alejandro Monteverde\n𝗦𝗰𝗲𝗻
  𝗮𝗿𝗶𝗼 : Alejandro Monteverde\, Rod Barr\, Leo Severino\n𝗣
@@ -1167,7 +1234,7 @@ DTSTAMP:20270113T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Gentle Monster
-DESCRIPTION:Gentle Monster\n(5.0 ↓︎)\n\nDrame\, Thriller\n𝟭𝗵𝟱
+DESCRIPTION:Gentle Monster\n(5.4 ↓︎)\n\nDrame\, Thriller\n𝟭𝗵𝟱
  𝟱\n\nAustria\, Germany\, France\, Sweden\, Singapore\, Finland\n(German
  \, English\, French)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Mar
  ie Kreutzer\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Marie Kreutzer\n𝗣𝗵
@@ -1197,7 +1264,7 @@ DTSTAMP:20270113T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Mona
-DESCRIPTION:The Debut\n(11.8 ↑︎)\n\nMusique\, Comédie\, Drame\n𝟭
+DESCRIPTION:The Debut\n(14.4 ↑︎)\n\nMusique\, Comédie\, Drame\n𝟭
  𝗵𝟰𝟱\n\nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
  𝘁𝗲𝘂𝗿 : Jesse Eisenberg\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Jes
  se Eisenberg\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Drew Dani
@@ -1230,7 +1297,7 @@ DTSTAMP:20270113T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:The Beekeeper 2
-DESCRIPTION:The Beekeeper 2\n(12.7 ↗︎)\n\nAction\, Crime\, Thriller\n
+DESCRIPTION:The Beekeeper 2\n(15.2 ↑︎)\n\nAction\, Crime\, Thriller\n
  𝟭𝗵𝟱𝟲\n\nUnited States\, United Kingdom\n(English)\n\n𝗥𝗲
  𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Timo Tjahjanto\n𝗦𝗰𝗲𝗻
  𝗮𝗿𝗶𝗼 : Kurt Wimmer\, Zak Penn\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿
@@ -1258,7 +1325,7 @@ DTSTAMP:20270120T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Le Journal d'une femme de chambre
-DESCRIPTION:Le Journal d'une femme de chambre\n(2.3 ↘︎)\n\nDrame\, Com
+DESCRIPTION:Le Journal d'une femme de chambre\n(2.9 ↘︎)\n\nDrame\, Com
  édie\n𝟭𝗵𝟯𝟰\n\nFrance\, Romania\n(French\, English\, Romanian)
  \n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Radu Jude\n𝗦𝗰𝗲
  𝗻𝗮𝗿𝗶𝗼 : Radu Jude\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵
@@ -1290,7 +1357,7 @@ DTSTAMP:20270120T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:River
-DESCRIPTION:River\n(7.0 ↑︎)\n\nHorreur\, Thriller\n𝟭𝗵𝟯𝟮\n\n
+DESCRIPTION:River\n(7.1 ↑︎)\n\nHorreur\, Thriller\n𝟭𝗵𝟯𝟮\n\n
  United States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 :
   Joshua Giuliano\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Joshua Giuliano\n𝗣
  𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Nick Matthews\n𝗣𝗿𝗼
@@ -1311,12 +1378,40 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/vxykugHZYZoR8NBtc
 CATEGORIES:Horreur,Thriller
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1316999@calendrier-cine-fr
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Tangles
+DESCRIPTION:Tangles\n(3.8)\n\nAnimation\, Drame\, Comédie\, Histoire\n𝟭
+ 𝗵𝟰𝟮\n\nUnited States\, Canada\n(English)\n\n𝗥𝗲𝗮𝗹𝗶
+ 𝘀𝗮𝘁𝗲𝘂𝗿 : Leah Nelson\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 :
+  Leah Nelson\, Trev Renney\, Sarah Leavitt\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁
+ 𝗶𝗼𝗻 : Monarch Media\, Point Grey Pictures\, LYLAS Pictures\n\n
+ 𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Julia Louis-Dreyfus\n- Abbi Jacobson\n- 
+ Bryan Cranston\n- Samira Wiley\n- Beanie Feldstein\n- Seth Rogen\n- Wanda 
+ Sykes\n- Bowen Yang\n- Pamela Adlon\n- Sarah Silverman\n- Adam Shapiro\n- 
+ Fern Grandin\n\n\n(synopsis non encore traduit sur TMDB)\nA young woman is
+  forced to return to the conservative small town where her bizarre family 
+ lives to take care of her mother\, having to deal with the cruel reality o
+ f her mom's Alzheimer disease and become the daughter they need.\n\n\nAffi
+ che : https://image.tmdb.org/t/p/w780/jaMZKp12Ad52iMb5DeEsKJtO9ID.jpg\n\nF
+ iche TMDB : https://www.themoviedb.org/movie/1316999\n\nDonnées fournies 
+ par The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/jaMZKp12Ad52iMb5DeEsKJtO9ID.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/jaMZKp12Ad52iMb5D
+ eEsKJtO9ID.jpg
+CATEGORIES:Animation,Drame,Comédie,Histoire
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1492198@calendrier-cine-fr
 DTSTAMP:20270127T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Artificial
-DESCRIPTION:Artificial\n(13.0 ↘︎)\n\nHistoire\, Drame\, Comédie\n𝟮
+DESCRIPTION:Artificial\n(14.4 ↘︎)\n\nHistoire\, Drame\, Comédie\n𝟮
  𝗵𝟮𝟭\n\nItaly\, United Kingdom\, United States\n(English)\n\n𝗥
  𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Luca Guadagnino\n𝗦𝗰𝗲
  𝗻𝗮𝗿𝗶𝗼 : Simon Rich\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽
@@ -1338,12 +1433,42 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/tD4JOGcI5SSBKSFo4
 CATEGORIES:Histoire,Drame,Comédie
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1473784@calendrier-cine-fr
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Bunker
+DESCRIPTION:Bunker\n(3.7)\n\nDrame\, Thriller\n𝟮𝗵𝟬𝟲\n\nFrance\,
+  Spain\, United States\n(English\, Spanish)\n\n𝗥𝗲𝗮𝗹𝗶𝘀
+ 𝗮𝘁𝗲𝘂𝗿 : Florian Zeller\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : 
+ Florian Zeller\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Ben Smi
+ thard\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Blue Morning Pictures\, 
+ Mod Producciones\, Pathé\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Javier Bard
+ em\n- Penélope Cruz\n- Stephen Graham\n- Paul Dano\n- Patrick Schwarzeneg
+ ger\n- Chloe Conh\n- Leah Conh\n- Mark Gatiss\n- Eileen Atkins\n- Karen As
+ coe\n- Jamie Bisping\n- Joe Rawlinson-Hunt\n\n\nUn architecte de renom se 
+ voit proposer de concevoir\, dans le plus grand secret\, un bunker de surv
+ ie pour un milliardaire convaincu que la fin du monde est proche. Tandis q
+ u’il se laisse séduire par ce projet moralement ambigu\, son épouse co
+ mmence à remettre en question leur mariage. Après 17 ans de vie commune\
+ , ont-ils encore les mêmes valeurs ? Les mêmes aspirations ? Les mêmes 
+ rêves ?\n\n\nAffiche : https://image.tmdb.org/t/p/w780/kieAMEXXG3Clnnie3H
+ huvBMISUH.jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/1473784\n\n
+ Données fournies par The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/kieAMEXXG3Clnnie3HhuvBMISUH.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/kieAMEXXG3Clnnie3
+ HhuvBMISUH.jpg
+CATEGORIES:Drame,Thriller
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1620313@calendrier-cine-fr
 DTSTAMP:20270127T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Le Château d’Arioka
-DESCRIPTION:黒牢城 — Kokurôjô\n(4.7 ↘︎)\n\nDrame\, Histoire\, My
+DESCRIPTION:黒牢城 — Kokurôjô\n(5.1 ↘︎)\n\nDrame\, Histoire\, My
  stère\n𝟮𝗵𝟮𝟳\n\nJapan\n(Japanese)\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Kiyoshi Kurosawa\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 
  : Kiyoshi Kurosawa\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : 佐
@@ -1408,8 +1533,8 @@ DTSTAMP:20270127T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Le Royaume d'Orïsha
-DESCRIPTION:Children of Blood and Bone\n(7.1 ↑︎)\n\nFantastique\, Avent
- ure\, Action\n𝟮𝗵𝟮𝟲\n\nUnited States\n(English)\n\n𝗥𝗲𝗮
+DESCRIPTION:Children of Blood and Bone\n(9.5 ↑︎)\n\nFantastique\, Actio
+ n\, Aventure\n𝟮𝗵𝟮𝟲\n\nUnited States\n(English)\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Gina Prince-Bythewood\n𝗦𝗰𝗲𝗻
  𝗮𝗿𝗶𝗼 : Gina Prince-Bythewood\, Tomi Adeyemi\n𝗣𝗵𝗼𝘁
  𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Polly Morgan\n𝗣𝗿𝗼𝗱𝘂𝗰
@@ -1429,7 +1554,7 @@ IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/wDKSMq8eHIA0Jox8qH5qPCq1e1j.jpg
 ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/wDKSMq8eHIA0Jox8q
  H5qPCq1e1j.jpg
-CATEGORIES:Fantastique,Aventure,Action
+CATEGORIES:Fantastique,Action,Aventure
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1096831@calendrier-cine-fr
@@ -1437,7 +1562,7 @@ DTSTAMP:20270127T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Maserati: The Brothers
-DESCRIPTION:Maserati: The Brothers\n(3.8)\n\nDrame\, Histoire\n𝟭𝗵𝟯
+DESCRIPTION:Maserati: The Brothers\n(4.6)\n\nDrame\, Histoire\n𝟭𝗵𝟯
  𝟮\n\nItaly\, United Kingdom\, United States\n(English\, Italian)\n\n
  𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Bobby Moresco\n𝗦𝗰𝗲
  𝗻𝗮𝗿𝗶𝗼 : Stefano Torrisi\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮
@@ -1459,12 +1584,43 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/uMqSH5wp4BaKBPKPv
 CATEGORIES:Drame,Histoire
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1414526@calendrier-cine-fr
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Peau d'homme
+DESCRIPTION:Peau d'homme\n(1.4)\n\nComédie\, Fantastique\, Musique\n𝟭
+ 𝗵𝟰𝟰\n\nFrance\, Belgium\n(French)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
+ 𝘁𝗲𝘂𝗿 : Léa Domenach\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Léa 
+ Domenach\, Clémence Dargent\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
+ 𝗲 : Elin Kirschfink\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Trésor
+  Films\, France 3 Cinéma\, uMedia\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Ca
+ therine Deneuve\n- Claire Pommet\n- Karin Viard\n- Laurent Stocker\n- Paul
+  de Saint Sernin\n- Louis Peres\n- Stefan Crepon\n- Eddy de Pretto\n- Melh
+ a Bedia\n- Estéban\n- Gilbert Melki\n- Justine Tristan Dartois\n\n\nEn 14
+ 80 et des poussières\, alors que la princesse Blanche se prépare à épo
+ user le beau prince du royaume voisin\, son père décide de la marier à 
+ Melchior\, son vulgaire chef des armées. C’est alors que sa marraine lu
+ i révèle être en possession d’une mystérieuse "peau" qui va permettr
+ e à Blanche\, si elle la revêt\, de devenir un homme et ainsi faire conn
+ aissance avec son futur mari incognito.\n\n\nAffiche : https://image.tmdb.
+ org/t/p/w780/6D6itYNIOXLJsb0l4FmlvZMK2o8.jpg\n\nFiche TMDB : https://www.t
+ hemoviedb.org/movie/1414526\n\nDonnées fournies par The Movie Database (T
+ MDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/6D6itYNIOXLJsb0l4FmlvZMK2o8.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/6D6itYNIOXLJsb0l4
+ FmlvZMK2o8.jpg
+CATEGORIES:Comédie,Fantastique,Musique
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-920167@calendrier-cine-fr
 DTSTAMP:20270127T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Witch on the Holy Night
-DESCRIPTION:魔法使いの夜 — Mahōtsukai no Yoru\n(5.2 →︎)\n\nAni
+DESCRIPTION:魔法使いの夜 — Mahōtsukai no Yoru\n(4.4 →︎)\n\nAni
  mation\, Fantastique\, Drame\n𝟮𝗵𝟭𝟬\n\nJapan\n(Japanese)\n\n
  𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Hikaru Kondō\, 竹内
  將\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : 寺尾優一\n𝗣
@@ -1493,7 +1649,7 @@ DTSTAMP:20270203T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Ben'Imana
-DESCRIPTION:Ben'Imana\n(1.6 ↘︎)\n\nDrame\n𝟭𝗵𝟰𝟭\n\nGabon\, N
+DESCRIPTION:Ben'Imana\n(1.8 →︎)\n\nDrame\n𝟭𝗵𝟰𝟭\n\nGabon\, N
  orway\, Rwanda\, France\n(Kinyarwanda)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿 : Marie-Clémentine Dusabejambo\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶
  𝗼 : Marie-Clémentine Dusabejambo\, Delphine Agut\n𝗣𝗵𝗼𝘁𝗼
@@ -1525,7 +1681,7 @@ DTSTAMP:20270203T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:L'Âge de Glace : Le Réveil du Volcan
-DESCRIPTION:Ice Age: Boiling Point\n(15.1 ↘︎)\n\nAventure\, Animation\,
+DESCRIPTION:Ice Age: Boiling Point\n(17.4 ↘︎)\n\nAventure\, Animation\,
   Familial\, Comédie\n𝟭𝗵𝟰𝟯\n\nUnited States\n(English)\n\n𝗥
  𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : John Donkin\n𝗦𝗰𝗲𝗻
  𝗮𝗿𝗶𝗼 : Michael Berg\, Ray DeLaurentis\, William Schifrin\n𝗣
@@ -1553,7 +1709,7 @@ DTSTAMP:20270203T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Muyi\, la légende du village des femmes
-DESCRIPTION:Muyi\, la légende du village des femmes\n(1.6)\n\nAction\, Ave
+DESCRIPTION:Muyi\, la légende du village des femmes\n(1.9)\n\nAction\, Ave
  nture\, Animation\, Fantastique\n𝟭𝗵𝟯𝟬\n\nFrance\n(French)\n\n
  𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Julien Chheng\n𝗦𝗰𝗲
  𝗻𝗮𝗿𝗶𝗼 : Julien Chheng\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼
@@ -1579,7 +1735,7 @@ DTSTAMP:20270203T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Reste avec moi
-DESCRIPTION:Remain\n(4.8 ↓︎)\n\nRomance\, Mystère\, Horreur\n\nUnited 
+DESCRIPTION:Remain\n(5.3 ↓︎)\n\nRomance\, Mystère\, Horreur\n\nUnited 
  States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : M. Nig
  ht Shyamalan\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : M. Night Shyamalan\n𝗣
  𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Adolpho Veloso\n𝗣𝗿
@@ -1637,7 +1793,7 @@ DTSTAMP:20270210T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Les Profs 3 - Back to le passé
-DESCRIPTION:Les Profs 3 - Back to le passé\n(1.5 →︎)\n\nComédie\n\nFr
+DESCRIPTION:Les Profs 3 - Back to le passé\n(1.7 ↗︎)\n\nComédie\n\nFr
  ance\n(French)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Pierre-Fr
  ançois Martin-Laval\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Pierre-François 
  Martin-Laval\, Mathias Gavarry\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 :
@@ -1667,7 +1823,7 @@ DTSTAMP:20270210T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Slayground
-DESCRIPTION:Slayground\n(5.0)\n\nAction\, Horreur\, Thriller\, Crime\n𝟭
+DESCRIPTION:Slayground\n(7.3)\n\nAction\, Horreur\, Thriller\, Crime\n𝟭
  𝗵𝟯𝟬\n\nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
  𝘁𝗲𝘂𝗿 : Jeremy Saulnier\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Jer
  emy Saulnier\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Magnus No
@@ -1698,7 +1854,7 @@ DTSTAMP:20270217T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:La Guerre des étoiles
-DESCRIPTION:Star Wars\n(33.6 ↗︎)\n\nAventure\, Action\, Science-Fiction
+DESCRIPTION:Star Wars\n(36.1 ↗︎)\n\nAventure\, Action\, Science-Fiction
  \n𝟮𝗵𝟬𝟭\n\nUnited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 
  𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 19 octobre 1977\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : George Lucas\n𝗦𝗰𝗲𝗻𝗮𝗿
@@ -1734,7 +1890,7 @@ DTSTAMP:20270217T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Le Clan des Fairbank
-DESCRIPTION:Wife & Dog\n(4.8)\n\nDrame\, Thriller\n\nUnited Kingdom\, Unite
+DESCRIPTION:Wife & Dog\n(4.9)\n\nDrame\, Thriller\n\nUnited Kingdom\, Unite
  d States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Guy 
  Ritchie\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Guy Ritchie\n𝗣𝗵𝗼𝘁
  𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Ed Wild\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁
@@ -1758,7 +1914,7 @@ DTSTAMP:20270217T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Musk
-DESCRIPTION:Musk\n(5.7 ↓︎)\n\nDocumentaire\n𝟯𝗵𝟱𝟴\n\nUnited 
+DESCRIPTION:Musk\n(8.1 ↓︎)\n\nDocumentaire\n𝟯𝗵𝟱𝟴\n\nUnited 
  States\n(English\, Portuguese\, Spanish)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
  𝘁𝗲𝘂𝗿 : Alex Gibney\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Alex Gi
  bney\, Michael J. Palmer\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲
@@ -1780,17 +1936,46 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/kTOeFV92c3QHJ3bEk
 CATEGORIES:Documentaire
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1542021@calendrier-cine-fr
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Mystik
+DESCRIPTION:Mystik\n(1.4)\n\nComédie\, Romance\n𝟭𝗵𝟮𝟲\n\nFrance
+ \n(French)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Raphaël 
+ Quenard\, Azedine Kasri\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Raphaël Quena
+ rd\, Azedine Kasri\, Guillaume Scaillet\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶
+ 𝗼𝗻 : Five Dogs\, Lipsum Productions\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 
+ :\n- Raphaël Quenard\n- François Cluzet\n- Hakim Jemili\n- Emmanuelle Be
+ rcot\n- Magalie Lépine-Blondeau\n\n\nLionel est policier municipal à Cas
+ seneuil\, petit village du Lot-et-Garonne. Moqué par les siens\, il rêve
+  d’être aimé pour ce qu’il est. Lorsque son amour d'enfance Angèle\
+ , devenue star d’une émission de télévision qu’elle anime avec son 
+ chat Mystik\, revient pour une soirée en son hommage\, Lionel retombe amo
+ ureux. Pour gagner du temps afin de la séduire\, Lionel s'embarque dans u
+ n projet aventureux : kidnapper Mystik.\n\n\nAffiche : https://image.tmdb.
+ org/t/p/w780/DsoJ7XN0SbfptkoLEwpQojdYbT.jpg\n\nFiche TMDB : https://www.th
+ emoviedb.org/movie/1542021\n\nDonnées fournies par The Movie Database (TM
+ DB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/DsoJ7XN0SbfptkoLEwpQojdYbT.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/DsoJ7XN0SbfptkoLE
+ wpQojdYbT.jpg
+CATEGORIES:Comédie,Romance
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1299329@calendrier-cine-fr
 DTSTAMP:20270224T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Josephine
-DESCRIPTION:Josephine\n(9.2 ↓︎)\n\nDrame\, Crime\n𝟮𝗵\n\nUnited St
+DESCRIPTION:Josephine\n(9.4 ↓︎)\n\nDrame\, Crime\n𝟮𝗵\n\nUnited St
  ates\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Beth de 
  Araújo\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Beth de Araújo\n𝗣𝗵𝗼
  𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Greta Zozula\n𝗣𝗿𝗼𝗱𝘂
  𝗰𝘁𝗶𝗼𝗻 : Kaplan Morrison\, Vibrato\, Kinematics\n\n𝗔𝗰
- 𝘁𝗲𝘂𝗿𝘀 :\n- Channing Tatum\n- Gemma Chan\n- Mason Reeves\n- 
+ 𝘁𝗲𝘂𝗿𝘀 :\n- Mason Reeves\n- Channing Tatum\n- Gemma Chan\n- 
  Philip Ettinger\n- Syra McCarthy\n- Eleanore Pienta\n- Dana Millican\n- Mi
  chael Angelo Covino\n- Stefanie Estes\n- Michael X. Sommers\n- Jimmy Dahro
  ug\n- Nate Duncan\n\n\nAprès avoir été accidentellement témoin d'un vi
@@ -1811,8 +1996,8 @@ DTSTAMP:20270303T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Nero\, chat noir
-DESCRIPTION:Gatto\n(9.9 ↑︎)\n\nAnimation\, Comédie\, Crime\, Familial\
- n𝟭𝗵𝟯𝟴\n\nUnited States\n(English\, Italian)\n\n𝗥𝗲𝗮
+DESCRIPTION:Gatto\n(11.5 ↑︎)\n\nAnimation\, Comédie\, Crime\, Familial
+ \n𝟭𝗵𝟯𝟴\n\nUnited States\n(English\, Italian)\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Enrico Casarosa\n𝗦𝗰𝗲𝗻𝗮
  𝗿𝗶𝗼 : Enrico Casarosa\, Tripper Clancy\, Andy Siara\n𝗣𝗵𝗼
  𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : David Juan Bianchi\, Brian Boyd\n
@@ -1841,7 +2026,7 @@ DTSTAMP:20270310T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Elsinore
-DESCRIPTION:Elsinore\n(9.3 ↗︎)\n\nDrame\n𝟭𝗵𝟱𝟭\n\nItaly\, Un
+DESCRIPTION:Elsinore\n(9.7 ↗︎)\n\nDrame\n𝟭𝗵𝟱𝟭\n\nItaly\, Un
  ited Kingdom\, United States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
  𝘁𝗲𝘂𝗿 : Simon Stone\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Stephen
   Beresford\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Mike Eley\n
@@ -1850,13 +2035,12 @@ DESCRIPTION:Elsinore\n(9.3 ↗︎)\n\nDrame\n𝟭𝗵𝟱𝟭\n\nItaly\, Un
  ivia Colman\n- Billie Piper\n- Johnny Flynn\n- Luke Thompson\n- David Daws
  on\n- Matthew Beard\n- Joe Locke\n- Monica Dolan\n- Georgie Glen\n- Sadie 
  Soverall\n- Adeel Akhtar\n\n\n(synopsis non encore traduit sur TMDB)\nThe 
- deeply emotional and inspirational true story of Ian Charleson\, a gifted 
- actor whose greatest challenge becomes his greatest triumph. Facing his ow
- n mortality with unflinching honesty\, wit\, and grace\, Charleson deliver
- s a courageous performance that becomes a source of healing and inspiratio
- n for those around him.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/uNC
- CAx9kzzRMwDHnCg7pBboPEec.jpg\n\nFiche TMDB : https://www.themoviedb.org/mo
- vie/1599230\n\nDonnées fournies par The Movie Database (TMDB)
+ true story of a gifted actor who faces his own mortality with courage\, wi
+ t and grace\, turning his greatest personal challenge into a source of str
+ ength and inspiration for those around him.\n\n\nAffiche : https://image.t
+ mdb.org/t/p/w780/uNCCAx9kzzRMwDHnCg7pBboPEec.jpg\n\nFiche TMDB : https://w
+ ww.themoviedb.org/movie/1599230\n\nDonnées fournies par The Movie Databas
+ e (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/uNCCAx9kzzRMwDHnCg7pBboPEec.jpg
@@ -1870,7 +2054,7 @@ DTSTAMP:20270310T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Kaamelott : Deuxième Volet\, partie 2
-DESCRIPTION:Kaamelott : Deuxième Volet\, partie 2\n(1.2 →︎)\n\nAventur
+DESCRIPTION:Kaamelott : Deuxième Volet\, partie 2\n(1.3 →︎)\n\nAventur
  e\, Fantastique\, Comédie\n\nFrance\n(French)\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Alexandre Astier\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 
  : Alexandre Astier\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Jea
@@ -1897,7 +2081,7 @@ DTSTAMP:20270310T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:L'Exorciste - Martyrs
-DESCRIPTION:The Exorcist: Martyrs\n(5.2 ↗︎)\n\nHorreur\n\nUnited States
+DESCRIPTION:The Exorcist: Martyrs\n(5.5 ↗︎)\n\nHorreur\n\nUnited States
  \n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Mike Flanaga
  n\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Mike Flanagan\n𝗣𝗵𝗼𝘁𝗼
  𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Michael Fimognari\n𝗣𝗿𝗼𝗱𝘂𝗰
@@ -1928,7 +2112,7 @@ DTSTAMP:20270317T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Le Chant du Rossignol - Deux Soeurs face à la Guerre
-DESCRIPTION:The Nightingale\n(6.6 →︎)\n\nDrame\n\nUnited States\n(Engli
+DESCRIPTION:The Nightingale\n(9.0 →︎)\n\nDrame\n\nUnited States\n(Engli
  sh)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Michael Morris\n𝗦
  𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Dana Stevens\, Ann Peacock\n𝗣𝗵𝗼
  𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : 정정훈\n𝗣𝗿𝗼𝗱𝘂𝗰
@@ -1951,12 +2135,70 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/b6CN8AAjev9ud7z9D
 CATEGORIES:Drame
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1466228@calendrier-cine-fr
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:The Comeback King
+DESCRIPTION:The Comeback King\n(3.5)\n\nComédie\, Western\, Romance\n\nUni
+ ted States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Ju
+ dd Apatow\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Judd Apatow\, Glen Powell\n
+ 𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Eric Steelberg\n𝗣
+ 𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Universal Pictures\, Apatow Product
+ ions\, BarnStorm Productions\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Glen Pow
+ ell\n- Cristin Milioti\n- Madelyn Cline\n- Stavros Halkias\n- Jin Hao Li\n
+ - Leanne Morgan\n- Kumail Nanjiani\n- Reba McEntire\n- Tig Notaro\n- Mike 
+ Birbiglia\n- Vanessa Bayer\n- Atsuko Okatsuka\n\n\nUne star de country wes
+ tern est en chute libre.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/dH
+ MQSBUsIh3epsx9MbFzG6RfsGK.jpg\n\nFiche TMDB : https://www.themoviedb.org/m
+ ovie/1466228\n\nDonnées fournies par The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/dHMQSBUsIh3epsx9M
+ bFzG6RfsGK.jpg
+CATEGORIES:Comédie,Western,Romance
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1718699@calendrier-cine-fr
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Not Alone
+DESCRIPTION:Not Alone\n(4.4)\n\nAnimation\, Comédie\, Familial\, Romance\,
+  Science-Fiction\n\nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀
+ 𝗮𝘁𝗲𝘂𝗿𝘀 : Eric Guillon\, Claire Dodgson\, Jonathan del Va
+ l\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Illumination\, Universal Pic
+ tures\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Timothée Chalamet\n- Selena Go
+ mez\n- Rob Brydon\n- Diane Morgan\n- Jamie Demetriou\n- Brett Goldstein\n-
+  Allison Janney\n- Lamorne Morris\n\n\nJoe est un mécanicien de fusées i
+ ntroverti. Fran est une brillante astro-botaniste qui met au point la tout
+ e première fusée au monde alimentée par des plantes. Joe et Fran prépa
+ rent ensemble le lancement inaugural de cette fusée révolutionnaire\, l
+ ’étincelle est immédiate entre eux\, mais aucun des deux n’est parti
+ culièrement doué en matière de romance. Les choses se compliquent lorsq
+ ue trois extraterrestres — petits\, turbulents et adorables — trouvent
+  refuge dans la maison de Joe. Dunk\, Welly et Shirm sont en fuite à trav
+ ers l’espace\, poursuivis par Zandro\, un représentant de la loi. Les e
+ xtraterrestres comprennent rapidement que la fusée de Fran pourrait leur 
+ offrir le moyen de rentrer chez eux en toute sécurité.\n\n\nAffiche : ht
+ tps://image.tmdb.org/t/p/w780/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg\n\nFiche TMD
+ B : https://www.themoviedb.org/movie/1718699\n\nDonnées fournies par The 
+ Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/9HqA8Hxwd7KNs6ttY
+ qRbXtYHLpv.jpg
+CATEGORIES:Animation,Comédie,Familial,Romance,Science-Fiction
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1177369@calendrier-cine-fr
 DTSTAMP:20270428T000000Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:The Legend of Zelda
-DESCRIPTION:The Legend of Zelda\n(6.4 ↑︎)\n\nAction\, Aventure\, Fantas
+DESCRIPTION:The Legend of Zelda\n(8.2 ↑︎)\n\nAction\, Aventure\, Fantas
  tique\n\nJapan\, United States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮
  𝘁𝗲𝘂𝗿 : Wes Ball\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : T.S. Nowli
  n\, Derek Connolly\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Pad
@@ -1976,12 +2218,39 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/4XuaHHQ5eR9czPZPH
 CATEGORIES:Action,Aventure,Fantastique
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1540936@calendrier-cine-fr
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Anything but Ghosts
+DESCRIPTION:Anything but Ghosts\n(3.5)\n\nHorreur\, Comédie\n\nUnited Stat
+ es\, United Arab Emirates\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
+ 𝗲𝘂𝗿 : Curry Barker\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Curry Bark
+ er\, Cooper Tomlinson\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : 
+ Taylor Clemons\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Spooky Pictures
+ \, Divide / Conquer\, Image Nation Studios\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀
+  :\n- Curry Barker\n- Cooper Tomlinson\n- Aaron Paul\n- Bryce Dallas Howar
+ d\n- Violet McGraw\n- Matthew Lillard\n- Chris Reinacher\n- Matty Finochio
+ \n- Matt Clarke\n- Halle Galloway\n- Amy Goodmurphy\n- Diego Stredel\n\n\n
+ (synopsis non encore traduit sur TMDB)\nWhen a group of fame-seeking wanna
+ be "ghosthunters" find themselves in over their heads\, things spiral wild
+ ly and terrifyingly out of control.\n\n\nAffiche : https://image.tmdb.org/
+ t/p/w780/xOIlWYYR3lOJWuMTjAU5U1MDlpS.jpg\n\nFiche TMDB : https://www.themo
+ viedb.org/movie/1540936\n\nDonnées fournies par The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/xOIlWYYR3lOJWuMTjAU5U1MDlpS.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/xOIlWYYR3lOJWuMTj
+ AU5U1MDlpS.jpg
+CATEGORIES:Horreur,Comédie
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1417668@calendrier-cine-fr
 DTSTAMP:20270526T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Star Wars: Starfighter
-DESCRIPTION:Star Wars: Starfighter\n(25.4)\n\nScience-Fiction\, Aventure\, 
+DESCRIPTION:Star Wars: Starfighter\n(22.4)\n\nScience-Fiction\, Aventure\, 
  Action\n\nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
  𝘂𝗿 : Shawn Levy\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Jonathan Tropper
  \n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Claudio Miranda\n𝗣
@@ -2008,7 +2277,7 @@ DTSTAMP:20270616T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Look Back
-DESCRIPTION:ルックバック — Rukku Bakku\n(5.2 ↘︎)\n\nDrame\n𝟭
+DESCRIPTION:ルックバック — Rukku Bakku\n(5.2 ↓︎)\n\nDrame\n𝟭
  𝗵𝟰𝟬\n\nJapan\n(Japanese)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
  𝘂𝗿 : Hirokazu Kore-eda\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Hirokazu 
  Kore-eda\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : 上野千蔵\
@@ -2034,26 +2303,26 @@ UID:tmdb-911916@calendrier-cine-fr
 DTSTAMP:20270616T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
-SUMMARY:Spider-Man: Beyond the Spider-Verse
-DESCRIPTION:Spider-Man: Beyond the Spider-Verse\n(20.9 ↑︎)\n\nAnimation
- \, Action\, Aventure\, Science-Fiction\n\nUnited States\n(English)\n\n𝗥
- 𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Bob Persichetti\, Justin K.
-  Thompson\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Christopher Miller\, Phil Lo
- rd\, David Callaham\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Al
- ice Brooks\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Columbia Pictures\,
-  Sony Pictures Animation\, Lord Miller\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n
- - Shameik Moore\n- Hailee Steinfeld\n- Oscar Isaac\n- Jason Schwartzman\n-
-  Jake Johnson\n- Issa Rae\n- Brian Tyree Henry\n- Luna Lauren Vélez\n- Da
- niel Kaluuya\n- Nicolas Cage\n- John Mulaney\n- Karan Soni\n\n\n(synopsis 
- non encore traduit sur TMDB)\nHunted by Miguel O’Hara’s Spider Society
-  and uncertain whether he can trust the friends who once stood beside him\
- , Miles finds himself trapped in a universe where he comes face-to-face wi
- th the Prowler - an alternate version of himself who never became Spider-M
- an. With his father’s life at stake\, Miles has to find his way home and
-  fight to change a future he refuses to believe is already written.\n\n\nA
- ffiche : https://image.tmdb.org/t/p/w780/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg\n
- \nFiche TMDB : https://www.themoviedb.org/movie/911916\n\nDonnées fournie
- s par The Movie Database (TMDB)
+SUMMARY:Spider-Man : Beyond the Spider-Verse
+DESCRIPTION:Spider-Man: Beyond the Spider-Verse\n(20.5 ↑︎)\n\nAnimation
+ \, Action\, Aventure\, Science-Fiction\n𝟮𝗵𝟰𝟬\n\nUnited States\
+ n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Bob Persi
+ chetti\, Justin K. Thompson\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Christophe
+ r Miller\, David Callaham\, Phil Lord\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮
+ 𝗽𝗵𝗶𝗲 : Alice Brooks\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 
+ : Columbia Pictures\, Sony Pictures Animation\, Lord Miller\n\n𝗔𝗰
+ 𝘁𝗲𝘂𝗿𝘀 :\n- Shameik Moore\n- Jharrel Jerome\n- Brian Tyree H
+ enry\n- Oscar Isaac\n- Hailee Steinfeld\n- Luna Lauren Vélez\n- Mahershal
+ a Ali\n- Jason Schwartzman\n- Jake Johnson\n- Nicolas Cage\n- Issa Rae\n- 
+ Karan Soni\n\n\n(synopsis non encore traduit sur TMDB)\nHunted by Miguel O
+ 'Hara's Spider Society and uncertain whether he can trust the friends who 
+ once stood beside him\, Miles finds himself trapped in a universe where he
+  comes face-to-face with the Prowler - an alternate version of himself who
+  never became Spider-Man. With his father's life at stake\, Miles has to f
+ ind his way home and fight to change a future he refuses to believe is alr
+ eady written.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/vhmHrWUrUKoct
+ CwXhYTJzLGy0t9.jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/911916
+ \n\nDonnées fournies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg
@@ -2067,7 +2336,7 @@ DTSTAMP:20270630T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Shrek 5
-DESCRIPTION:Shrek 5\n(8.6 ↑︎)\n\nComédie\, Animation\, Fantastique\, A
+DESCRIPTION:Shrek 5\n(8.5 ↑︎)\n\nComédie\, Animation\, Fantastique\, A
  venture\, Familial\n\nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿𝘀 : Walt Dohrn\, Conrad Vernon\n𝗦𝗰𝗲𝗻
  𝗮𝗿𝗶𝗼 : Michael McCullers\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼
@@ -2091,7 +2360,7 @@ DTSTAMP:20270707T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Man of Tomorrow
-DESCRIPTION:Man of Tomorrow\n(4.3 →︎)\n\nAction\, Science-Fiction\, Ave
+DESCRIPTION:Man of Tomorrow\n(4.6 ↗︎)\n\nAction\, Science-Fiction\, Ave
  nture\n\nUnited States\n(English)\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
  𝘂𝗿 : James Gunn\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : James Gunn\n𝗣
  𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Sam McCurdy\n𝗣𝗿𝗼
