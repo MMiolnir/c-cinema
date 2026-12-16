@@ -11,43 +11,12 @@ X-WR-CALDESC:Sorties en salles en France. Données fournies par The Movie D
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:event-1003596@calendrier-cine-fr
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Avengers : Doomsday
-DESCRIPTION:Avengers: Doomsday\n(771.8 ↑︎)\n\nScience-Fiction\, Action\
- , Aventure\n𝟮𝗵𝟰𝟱\n\nUnited States\n(English\, Spanish\, Albani
- an)\n𝗔𝗩𝗣\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Jo
- e Russo\, Anthony Russo\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Stephen McFeel
- y\, Michael Waldron\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Ne
- wton Thomas Sigel\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Marvel Studi
- os\, Kevin Feige Productions\, AGBO\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- R
- obert Downey Jr.\n- Chris Evans\n- Chris Hemsworth\n- Pedro Pascal\n- Paul
-  Rudd\n- Anthony Mackie\n- Florence Pugh\n- Vanessa Kirby\n- Ebon Moss-Bac
- hrach\n- Wyatt Russell\n- Channing Tatum\n- Simu Liu\n\n\nLes Avengers\, l
- es Wakandais\, les Quatre Fantastiques\, les New Avengers et les X-Men\, t
- ous héros issus de trois univers distincts se retrouvent sur une trajecto
- ire de collision mortelle et font face à une menace existentielle sans pr
- écédent\, comme ils n'en ont jamais rencontré auparavant\, le Docteur D
- oom.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/xKkL4f32x48xDD9Js7OAeH
- aAp4S.jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/1003596\n\nSéa
- nce relevée sur AlloCiné.\nDonnées fournies par The Movie Database (TMD
- B)
-TRANSP:TRANSPARENT
-IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/xKkL4f32x48xDD9Js
- 7OAeHaAp4S.jpg
-CATEGORIES:Science-Fiction,Action,Aventure
-END:VEVENT
-BEGIN:VEVENT
 UID:event-1613021@calendrier-cine-fr
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Camembert
-DESCRIPTION:Camembert\n(3.3)\n\nComédie\n𝟭𝗵𝟯𝟮\n\nFrance\n(Fren
+DESCRIPTION:Camembert\n(3.1)\n\nComédie\n𝟭𝗵𝟯𝟮\n\nFrance\n(Fren
  ch)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 4
   octobre 2024\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Matthi
  eu Rumani\, Nicolas Slomka\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Matthieu Ru
@@ -86,7 +55,7 @@ DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Marie-Antoinette
-DESCRIPTION:Marie Antoinette\n(6.5)\n\nDrame\, Histoire\n𝟮𝗵𝟬𝟯\n
+DESCRIPTION:Marie Antoinette\n(6.7)\n\nDrame\, Histoire\n𝟮𝗵𝟬𝟯\n
  \nJapan\, United States\, France\n(English\, French\, Latin)\n𝗦𝗼𝗿
  𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 mai 2006\n\n
  𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sofia Coppola\n𝗦𝗰𝗲
@@ -152,7 +121,7 @@ DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Angry Birds : La grande envolée
-DESCRIPTION:The Angry Birds Movie 3\n(21.1 ↑︎)\n\nAventure\, Animation\
+DESCRIPTION:The Angry Birds Movie 3\n(23.8 ↑︎)\n\nAventure\, Animation\
  , Comédie\, Familial\, Science-Fiction\n𝟭𝗵𝟯𝟲\n\nFinland\, Jap
  an\, United States\, India\, Hong Kong SAR China\, United Kingdom\n(Englis
  h)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮
@@ -181,12 +150,12 @@ DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Quantum of Solace
-DESCRIPTION:Quantum of Solace\n(12.9)\n\nAventure\, Action\, Thriller\n𝟭
+DESCRIPTION:Quantum of Solace\n(11.6)\n\nAventure\, Action\, Thriller\n𝟭
  𝗵𝟰𝟳\n\nUnited Kingdom\, United States\n(English\, Spanish\, Itali
  an)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 3
  1 octobre 2008\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Marc Fors
- ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Paul Haggis\, Neal P
- urvis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
+ ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Neal Purvis\, Paul H
+ aggis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
  \, Josh Bleibtreu\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Producti
  ons\, Metro-Goldwyn-Mayer\, Columbia Pictures\n\n𝗔𝗰𝘁𝗲𝘂𝗿
  𝘀 :\n- Daniel Craig\n- Olga Kurylenko\n- Mathieu Amalric\n- Judi Dench\
@@ -221,7 +190,7 @@ DTSTAMP:20270112T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Taxi Driver
-DESCRIPTION:Taxi Driver\n(18.9)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
+DESCRIPTION:Taxi Driver\n(17.5)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
  d States\n(English\, Spanish)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 2 juin 1976\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Paul Sc
@@ -251,7 +220,7 @@ DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Skyfall
-DESCRIPTION:Skyfall\n(17.9)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Skyfall\n(16.2)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟯\n\nUnited Kingdom\, United States\n(English)\n𝗦𝗼𝗿𝘁𝗶
  𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 26 octobre 2012\n\n𝗥
  𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦𝗰𝗲𝗻
@@ -288,24 +257,24 @@ DTSTAMP:20270116T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Somnambule
-DESCRIPTION:Somnambule\n(1.3)\n\nComédie\n\nFrance\n(French)\n𝗔𝗩𝗣
-  - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 3 fevri
- er 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Tarek Boudali\n
- 𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Tarek Boudali\n𝗣𝗵𝗼𝘁𝗼𝗴
- 𝗿𝗮𝗽𝗵𝗶𝗲 : Vincent Richard-Marquis\n𝗣𝗿𝗼𝗱𝘂
- 𝗰𝘁𝗶𝗼𝗻 : Axel Films\, TF1 Films Production\, StudioCanal\n\n
- 𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Tarek Boudali\n- Philippe Lacheau\n- Él
- odie Fontan\n- Julien Arruti\n- Alice David\n- Gérard Jugnot\n- François
-  Berléand\n- Antoine Duléry\n- Claude Perron\n- Patrick Timsit\n- Lionne
- l Astier\n- Gérard Hernandez\n\n\nAdam est somnambule : dès qu'il s'endo
- rt\, il change totalement de personnalité... et fait des folies. Un matin
- \, en se réveillant\, il voit Estelle\, la fille de son patron\, ligotée
-  dans sa salle de bain. Il n'a aucun souvenir de ce qui s'est passé. Pour
- suivi par la police\, il doit résoudre ce mystère pour ne pas finir en p
- rison.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/71dsQ2w28Iy0owZTiRJH
- ApPKkXN.jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/1454106\n\nS
- éance relevée sur AlloCiné.\nDonnées fournies par The Movie Database (
- TMDB)
+DESCRIPTION:Somnambule\n(1.3 →︎)\n\nComédie\n\nFrance\n(French)\n𝗔
+ 𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 :
+  3 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Tarek Bo
+ udali\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Tarek Boudali\n𝗣𝗵𝗼𝘁
+ 𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Vincent Richard-Marquis\n𝗣𝗿𝗼
+ 𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Axel Films\, TF1 Films Production\, StudioC
+ anal\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Tarek Boudali\n- Philippe Lachea
+ u\n- Élodie Fontan\n- Julien Arruti\n- Alice David\n- Gérard Jugnot\n- F
+ rançois Berléand\n- Antoine Duléry\n- Claude Perron\n- Patrick Timsit\n
+ - Lionnel Astier\n- Gérard Hernandez\n\n\nAdam est somnambule : dès qu'i
+ l s'endort\, il change totalement de personnalité... et fait des folies. 
+ Un matin\, en se réveillant\, il voit Estelle\, la fille de son patron\, 
+ ligotée dans sa salle de bain. Il n'a aucun souvenir de ce qui s'est pass
+ é. Poursuivi par la police\, il doit résoudre ce mystère pour ne pas fi
+ nir en prison.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/71dsQ2w28Iy0
+ owZTiRJHApPKkXN.jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/14541
+ 06\n\nSéance relevée sur AlloCiné.\nDonnées fournies par The Movie Dat
+ abase (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/71dsQ2w28Iy0owZTiRJHApPKkXN.jpg
@@ -354,7 +323,7 @@ DTSTAMP:20270121T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Spectre
-DESCRIPTION:Spectre\n(14.7)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Spectre\n(13.3)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟴\n\nUnited Kingdom\, United States\n(English\, French\, Spanish)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 10 novembr
  e 2015\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦
@@ -421,7 +390,7 @@ DTSTAMP:20270124T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Melody pour un ours
-DESCRIPTION:Melody pour un ours\n(1.2)\n\nAventure\, Familial\n\nFrance\n(F
+DESCRIPTION:Melody pour un ours\n(1.1)\n\nAventure\, Familial\n\nFrance\n(F
  rench)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻
  𝗮𝗹𝗲 : 10 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂
  𝗿 : Gilles de Maistre\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Gilles de Mai
@@ -454,11 +423,11 @@ DTSTAMP:20270125T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Casino
-DESCRIPTION:Casino\n(10.9)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
+DESCRIPTION:Casino\n(10.8)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
  nited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿
  𝗶𝗾𝘂𝗲 : 13 mars 1996\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
- 𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Martin Scor
- sese\, Nicholas Pileggi\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 
+ 𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Nicholas Pi
+ leggi\, Martin Scorsese\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 
  : Robert Richardson\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Universal 
  Pictures\, Syalis DA\, Légende Films\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n-
   Robert De Niro\n- Sharon Stone\n- Joe Pesci\n- James Woods\n- Don Rickles
@@ -488,7 +457,7 @@ DTSTAMP:20270128T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Les Infiltrés
-DESCRIPTION:The Departed\n(21.4)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
+DESCRIPTION:The Departed\n(20.5)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
  𝟭\n\nHong Kong SAR China\, United States\n(English\, Cantonese)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 29 novembr
  e 2006\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n
@@ -528,26 +497,26 @@ DTSTAMP:20270129T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Mourir peut attendre
-DESCRIPTION:No Time to Die\n(17.9)\n\nAction\, Thriller\, Aventure\n𝟮
+DESCRIPTION:No Time to Die\n(16.5)\n\nAction\, Thriller\, Aventure\n𝟮
  𝗵𝟰𝟯\n\nUnited Kingdom\, United States\n(English\, Russian\, Frenc
  h)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 6 
  octobre 2021\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Cary Joji F
- ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Cary Joji Fukunaga\, Neal Purv
- is\, Robert Wade\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Linus
-  Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Productions\, Me
- tro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel Craig\n- Lé
- a Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- Ben Whishaw\n
- - Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Magnussen\n- Ch
- ristoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les services secre
- ts et coule des jours heureux en Jamaïque. Mais sa tranquillité est de c
- ourte durée car son vieil ami Felix Leiter de la CIA débarque pour solli
- citer son aide : il s'agit de sauver un scientifique qui vient d'être kid
- nappé. Mais la mission se révèle bien plus dangereuse que prévu et Bon
- d se retrouve aux trousses d'un mystérieux ennemi détenant de redoutable
- s armes technologiques…\n\n\nAffiche : https://image.tmdb.org/t/p/w780/q
- seURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.themoviedb.org/
- movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées fournies par The
-  Movie Database (TMDB)
+ ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Phoebe Waller-Br
+ idge\, Cary Joji Fukunaga\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
+ 𝗲 : Linus Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Prod
+ uctions\, Metro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel 
+ Craig\n- Léa Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- B
+ en Whishaw\n- Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Mag
+ nussen\n- Christoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les se
+ rvices secrets et coule des jours heureux en Jamaïque. Mais sa tranquilli
+ té est de courte durée car son vieil ami Felix Leiter de la CIA débarqu
+ e pour solliciter son aide : il s'agit de sauver un scientifique qui vient
+  d'être kidnappé. Mais la mission se révèle bien plus dangereuse que p
+ révu et Bond se retrouve aux trousses d'un mystérieux ennemi détenant d
+ e redoutables armes technologiques…\n\n\nAffiche : https://image.tmdb.or
+ g/t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.the
+ moviedb.org/movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées four
+ nies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg
@@ -561,7 +530,7 @@ DTSTAMP:20270204T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Shutter Island
-DESCRIPTION:Shutter Island\n(24.7)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
+DESCRIPTION:Shutter Island\n(22.3)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
  𝟭𝟴\n\nUnited States\n(English\, German)\n𝗦𝗼𝗿𝘁𝗶𝗲 
  𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 fevrier 2010\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮
