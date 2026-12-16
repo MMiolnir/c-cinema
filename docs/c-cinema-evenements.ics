@@ -11,44 +11,43 @@ X-WR-CALDESC:Sorties en salles en France. Données fournies par The Movie D
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:event-313369@calendrier-cine-fr
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:La La Land
-DESCRIPTION:La La Land\n(24.8 ↗︎)\n\nComédie\, Drame\, Romance\n𝟮
- 𝗵𝟬𝟴\n\nUnited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵
- 𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 25 janvier 2017\n\n𝗥𝗲𝗮𝗹
- 𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Damien Chazelle\n𝗦𝗰𝗲𝗻𝗮𝗿
- 𝗶𝗼 : Damien Chazelle\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
- 𝗲 : Linus Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Summit E
- ntertainment\, Gilbert Films\, Impostor Pictures\n\n𝗔𝗰𝘁𝗲𝘂
- 𝗿𝘀 :\n- Ryan Gosling\n- Emma Stone\n- John Legend\n- Rosemarie DeWit
- t\n- Finn Wittrock\n- Callie Hernandez\n- Sonoya Mizuno\n- Jessica Rothe\n
- - Tom Everett Scott\n- Josh Pence\n- J.K. Simmons\n- Amiée Conn\n\n\nAu c
- œur de Los Angeles\, une actrice en devenir prénommée Mia sert des caf
- és entre deux auditions. De son côté\, Sebastian\, passionné de jazz\,
-  joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deu
- x sont bien loin de la vie rêvée à laquelle ils aspirent… Le destin v
- a réunir ces doux rêveurs\, mais leur coup de foudre résistera-t-il aux
-  tentations\, aux déceptions\, et à la vie trépidante d’Hollywood ?\n
- \n\nAffiche : https://image.tmdb.org/t/p/w780/5KIj6aioW1UtUT1IV0qqW5iZbNH.
- jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/313369\n\nSéance rel
- evée sur AlloCiné.\nDonnées fournies par The Movie Database (TMDB)
+UID:event-1003596@calendrier-cine-fr
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Avengers : Doomsday
+DESCRIPTION:Avengers: Doomsday\n(771.8 ↑︎)\n\nScience-Fiction\, Action\
+ , Aventure\n𝟮𝗵𝟰𝟱\n\nUnited States\n(English\, Spanish\, Albani
+ an)\n𝗔𝗩𝗣\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Jo
+ e Russo\, Anthony Russo\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Stephen McFeel
+ y\, Michael Waldron\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Ne
+ wton Thomas Sigel\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Marvel Studi
+ os\, Kevin Feige Productions\, AGBO\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- R
+ obert Downey Jr.\n- Chris Evans\n- Chris Hemsworth\n- Pedro Pascal\n- Paul
+  Rudd\n- Anthony Mackie\n- Florence Pugh\n- Vanessa Kirby\n- Ebon Moss-Bac
+ hrach\n- Wyatt Russell\n- Channing Tatum\n- Simu Liu\n\n\nLes Avengers\, l
+ es Wakandais\, les Quatre Fantastiques\, les New Avengers et les X-Men\, t
+ ous héros issus de trois univers distincts se retrouvent sur une trajecto
+ ire de collision mortelle et font face à une menace existentielle sans pr
+ écédent\, comme ils n'en ont jamais rencontré auparavant\, le Docteur D
+ oom.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/xKkL4f32x48xDD9Js7OAeH
+ aAp4S.jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/1003596\n\nSéa
+ nce relevée sur AlloCiné.\nDonnées fournies par The Movie Database (TMD
+ B)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/5KIj6aioW1UtUT1IV0qqW5iZbNH.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/5KIj6aioW1UtUT1IV
- 0qqW5iZbNH.jpg
-CATEGORIES:Comédie,Drame,Romance
+ t/p/w780/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/xKkL4f32x48xDD9Js
+ 7OAeHaAp4S.jpg
+CATEGORIES:Science-Fiction,Action,Aventure
 END:VEVENT
 BEGIN:VEVENT
 UID:event-1613021@calendrier-cine-fr
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
 SUMMARY:Camembert
-DESCRIPTION:Camembert\n(3.2)\n\nComédie\n𝟭𝗵𝟯𝟮\n\nFrance\n(Fren
+DESCRIPTION:Camembert\n(3.3)\n\nComédie\n𝟭𝗵𝟯𝟮\n\nFrance\n(Fren
  ch)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 4
   octobre 2024\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Matthi
  eu Rumani\, Nicolas Slomka\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Matthieu Ru
@@ -82,42 +81,12 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/6SXZREznWh5vAQCcn
 CATEGORIES:Comédie
 END:VEVENT
 BEGIN:VEVENT
-UID:event-1170608@calendrier-cine-fr
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Dune : Troisième partie
-DESCRIPTION:Dune: Part Three\n(147.1 ↑︎)\n\nScience-Fiction\, Aventure\
- n𝟮𝗵𝟯𝟬\n\nUnited States\, United Arab Emirates\n(English)\n𝗔
- 𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 :
-  16 decembre 2026\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Denis 
- Villeneuve\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Denis Villeneuve\, Brian K.
-  Vaughan\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Linus Sandgre
- n\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Legendary Pictures\, Image N
- ation Studios\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Timothée Chalamet\n- Z
- endaya\n- Jason Momoa\n- Florence Pugh\n- Rebecca Ferguson\n- Isaach de Ba
- nkolé\n- Charlotte Rampling\n- Anya Taylor-Joy\n- Robert Pattinson\n- Jav
- ier Bardem\n- Nakoa-Wolf Momoa\n- Ida Brooke\n\n\nL'empereur Paul Atraides
-  fait face aux retombées de son ascensions au pouvoir alors que des compl
- ots politiques et une guerre sainte à l'échelle de la galaxie mettent en
-  danger l'avenir que lui seul peut voir.\n\n\nAffiche : https://image.tmdb
- .org/t/p/w780/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg\n\nFiche TMDB : https://www.
- themoviedb.org/movie/1170608\n\nSéance relevée sur AlloCiné.\nDonnées 
- fournies par The Movie Database (TMDB)
-TRANSP:TRANSPARENT
-IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/kAGuZsiwtwerp1ilW
- BBLqpWuQ6W.jpg
-CATEGORIES:Science-Fiction,Aventure
-END:VEVENT
-BEGIN:VEVENT
 UID:event-1887@calendrier-cine-fr
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
 SUMMARY:Marie-Antoinette
-DESCRIPTION:Marie Antoinette\n(6.8)\n\nDrame\, Histoire\n𝟮𝗵𝟬𝟯\n
+DESCRIPTION:Marie Antoinette\n(6.5)\n\nDrame\, Histoire\n𝟮𝗵𝟬𝟯\n
  \nJapan\, United States\, France\n(English\, French\, Latin)\n𝗦𝗼𝗿
  𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 mai 2006\n\n
  𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sofia Coppola\n𝗦𝗰𝗲
@@ -146,33 +115,65 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/gyZQYEbG4ske29Uh8
 CATEGORIES:Drame,Histoire
 END:VEVENT
 BEGIN:VEVENT
+UID:event-313369@calendrier-cine-fr
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:La La Land
+DESCRIPTION:La La Land\n(24.2 ↗︎)\n\nComédie\, Drame\, Romance\n𝟮
+ 𝗵𝟬𝟴\n\nUnited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵
+ 𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 25 janvier 2017\n\n𝗥𝗲𝗮𝗹
+ 𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Damien Chazelle\n𝗦𝗰𝗲𝗻𝗮𝗿
+ 𝗶𝗼 : Damien Chazelle\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
+ 𝗲 : Linus Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Summit E
+ ntertainment\, Gilbert Films\, Impostor Pictures\n\n𝗔𝗰𝘁𝗲𝘂
+ 𝗿𝘀 :\n- Ryan Gosling\n- Emma Stone\n- John Legend\n- Rosemarie DeWit
+ t\n- Finn Wittrock\n- Callie Hernandez\n- Sonoya Mizuno\n- Jessica Rothe\n
+ - Tom Everett Scott\n- Josh Pence\n- J.K. Simmons\n- Amiée Conn\n\n\nAu c
+ œur de Los Angeles\, une actrice en devenir prénommée Mia sert des caf
+ és entre deux auditions. De son côté\, Sebastian\, passionné de jazz\,
+  joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deu
+ x sont bien loin de la vie rêvée à laquelle ils aspirent… Le destin v
+ a réunir ces doux rêveurs\, mais leur coup de foudre résistera-t-il aux
+  tentations\, aux déceptions\, et à la vie trépidante d’Hollywood ?\n
+ \n\nAffiche : https://image.tmdb.org/t/p/w780/5KIj6aioW1UtUT1IV0qqW5iZbNH.
+ jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/313369\n\nSéance rel
+ evée sur AlloCiné.\nDonnées fournies par The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/5KIj6aioW1UtUT1IV0qqW5iZbNH.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/5KIj6aioW1UtUT1IV
+ 0qqW5iZbNH.jpg
+CATEGORIES:Comédie,Drame,Romance
+END:VEVENT
+BEGIN:VEVENT
 UID:event-1300926@calendrier-cine-fr
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Angry Birds : La grande envolée
-DESCRIPTION:The Angry Birds Movie 3\n(19.7 ↑︎)\n\nAventure\, Animation\
- , Comédie\, Familial\n𝟭𝗵𝟯𝟲\n\nFinland\, Japan\, United States
- \, India\, Hong Kong SAR China\, United Kingdom\n(English)\n𝗔𝗩𝗣 -
-  𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 23 decemb
- re 2026\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : John Rice\n𝗦
- 𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Thurop Van Orman\n𝗣𝗿𝗼𝗱𝘂𝗰
- 𝘁𝗶𝗼𝗻 : Rovio Animation\, Sega of America\, Flywheel Media\n\n
- 𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Jason Sudeikis\n- Josh Gad\n- Rachel Blo
- om\n- Emma Myers\n- Walker Scobell\n- Danny McBride\n- Marcello Hernández
- \n- Tim Robinson\n- Anna Cathcart\n- Maitreyi Ramakrishnan\n- Nikki Glaser
- \n- Psalm West\n\n\nEn cette période de fêtes de fin d’année\, un Ang
- ry Bird va devoir relever son plus grand défi : survivre à la paternité
- … tout en sauvant le monde !.\n\n\nAffiche : https://image.tmdb.org/t/p/
- w780/fzbkRRQYPfDn5iWHGo4rKFpyDXg.jpg\n\nFiche TMDB : https://www.themovied
- b.org/movie/1300926\n\nSéance relevée sur AlloCiné.\nDonnées fournies 
- par The Movie Database (TMDB)
+DESCRIPTION:The Angry Birds Movie 3\n(21.1 ↑︎)\n\nAventure\, Animation\
+ , Comédie\, Familial\, Science-Fiction\n𝟭𝗵𝟯𝟲\n\nFinland\, Jap
+ an\, United States\, India\, Hong Kong SAR China\, United Kingdom\n(Englis
+ h)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮
+ 𝗹𝗲 : 23 decembre 2026\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂
+ 𝗿 : John Rice\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Thurop Van Orman\n
+ 𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Rovio Animation\, Sega of Ameri
+ ca\, Flywheel Media\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Jason Sudeikis\n-
+  Josh Gad\n- Rachel Bloom\n- Emma Myers\n- Walker Scobell\n- Danny McBride
+ \n- Marcello Hernández\n- Tim Robinson\n- Anna Cathcart\n- Maitreyi Ramak
+ rishnan\n- Nikki Glaser\n- Psalm West\n\n\nEn cette période de fêtes de 
+ fin d’année\, un Angry Bird va devoir relever son plus grand défi : su
+ rvivre à la paternité… tout en sauvant le monde !.\n\n\nAffiche : http
+ s://image.tmdb.org/t/p/w780/fzbkRRQYPfDn5iWHGo4rKFpyDXg.jpg\n\nFiche TMDB 
+ : https://www.themoviedb.org/movie/1300926\n\nSéance relevée sur AlloCin
+ é.\nDonnées fournies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/fzbkRRQYPfDn5iWHGo4rKFpyDXg.jpg
 ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/fzbkRRQYPfDn5iWHG
  o4rKFpyDXg.jpg
-CATEGORIES:Aventure,Animation,Comédie,Familial
+CATEGORIES:Aventure,Animation,Comédie,Familial,Science-Fiction
 END:VEVENT
 BEGIN:VEVENT
 UID:event-10764@calendrier-cine-fr
@@ -180,12 +181,12 @@ DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Quantum of Solace
-DESCRIPTION:Quantum of Solace\n(13.1)\n\nAventure\, Action\, Thriller\n𝟭
+DESCRIPTION:Quantum of Solace\n(12.9)\n\nAventure\, Action\, Thriller\n𝟭
  𝗵𝟰𝟳\n\nUnited Kingdom\, United States\n(English\, Spanish\, Itali
  an)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 3
  1 octobre 2008\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Marc Fors
- ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Neal Purvis\, Paul H
- aggis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
+ ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Paul Haggis\, Neal P
+ urvis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
  \, Josh Bleibtreu\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Producti
  ons\, Metro-Goldwyn-Mayer\, Columbia Pictures\n\n𝗔𝗰𝘁𝗲𝘂𝗿
  𝘀 :\n- Daniel Craig\n- Olga Kurylenko\n- Mathieu Amalric\n- Judi Dench\
@@ -220,7 +221,7 @@ DTSTAMP:20270112T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Taxi Driver
-DESCRIPTION:Taxi Driver\n(18.3)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
+DESCRIPTION:Taxi Driver\n(18.9)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
  d States\n(English\, Spanish)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 2 juin 1976\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Paul Sc
@@ -250,7 +251,7 @@ DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Skyfall
-DESCRIPTION:Skyfall\n(18.0)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Skyfall\n(17.9)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟯\n\nUnited Kingdom\, United States\n(English)\n𝗦𝗼𝗿𝘁𝗶
  𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 26 octobre 2012\n\n𝗥
  𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦𝗰𝗲𝗻
@@ -287,7 +288,7 @@ DTSTAMP:20270116T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Somnambule
-DESCRIPTION:Somnambule\n(1.5)\n\nComédie\n\nFrance\n(French)\n𝗔𝗩𝗣
+DESCRIPTION:Somnambule\n(1.3)\n\nComédie\n\nFrance\n(French)\n𝗔𝗩𝗣
   - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 3 fevri
  er 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Tarek Boudali\n
  𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Tarek Boudali\n𝗣𝗵𝗼𝘁𝗼𝗴
@@ -318,7 +319,7 @@ DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Les Affranchis
-DESCRIPTION:GoodFellas\n(25.9)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
+DESCRIPTION:GoodFellas\n(24.1)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
   States\n(English\, Italian)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 12 septembre 1990\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 :
@@ -353,32 +354,32 @@ DTSTAMP:20270121T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Spectre
-DESCRIPTION:Spectre\n(15.4)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Spectre\n(14.7)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟴\n\nUnited Kingdom\, United States\n(English\, French\, Spanish)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 10 novembr
  e 2015\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦
- 𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : John Logan\, Neal Purvis\, Robert Wade\n
- 𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Hoyte van Hoytema\n𝗣
- 𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Metro-Goldwyn-Mayer\, Columbia Pict
- ures\, EON Productions\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel Craig\n
- - Christoph Waltz\n- Léa Seydoux\n- Ralph Fiennes\n- Monica Bellucci\n- B
- en Whishaw\n- Naomie Harris\n- Dave Bautista\n- Andrew Scott\n- Rory Kinne
- ar\n- Jesper Christensen\n- Alessandro Cremona\n\n\nUn message cryptique s
- urgi du passé entraîne James Bond dans une mission très personnelle à 
- Mexico puis à Rome\, où il rencontre Lucia Sciarra\, la très belle veuv
- e d’un célèbre criminel. Bond réussit à infiltrer une réunion secr
- ète révélant une redoutable organisation baptisée Spectre. Pendant ce 
- temps\, à Londres\, Max Denbigh\, le nouveau directeur du Centre pour la 
- Sécurité Nationale\, remet en cause les actions de Bond et l’existence
-  même du MI6\, dirigé par M. Bond persuade Moneypenny et Q de l’aider 
- secrètement à localiser Madeleine Swann\, la fille de son vieil ennemi\,
-  Mr White\, qui pourrait détenir le moyen de détruire Spectre. Fille de 
- tueur\, Madeleine comprend Bond mieux que personne… En s’approchant du
-  cœur de Spectre\, Bond va découvrir qu’il existe peut-être un terrib
- le lien entre lui et le mystérieux ennemi qu’il traque…\n\n\nAffiche 
- : https://image.tmdb.org/t/p/w780/AwCpcShhgRqoVPWhOzs4JiI4dlK.jpg\n\nFiche
-  TMDB : https://www.themoviedb.org/movie/206647\n\nSéance relevée sur Al
- loCiné.\nDonnées fournies par The Movie Database (TMDB)
+ 𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : John Logan\, Jez Butterworth\, Robert Wade\
+ n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Hoyte van Hoytema\n
+ 𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Metro-Goldwyn-Mayer\, Columbia 
+ Pictures\, EON Productions\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel Cra
+ ig\n- Christoph Waltz\n- Léa Seydoux\n- Ralph Fiennes\n- Monica Bellucci\
+ n- Ben Whishaw\n- Naomie Harris\n- Dave Bautista\n- Andrew Scott\n- Rory K
+ innear\n- Jesper Christensen\n- Alessandro Cremona\n\n\nUn message cryptiq
+ ue surgi du passé entraîne James Bond dans une mission très personnelle
+  à Mexico puis à Rome\, où il rencontre Lucia Sciarra\, la très belle 
+ veuve d’un célèbre criminel. Bond réussit à infiltrer une réunion s
+ ecrète révélant une redoutable organisation baptisée Spectre. Pendant 
+ ce temps\, à Londres\, Max Denbigh\, le nouveau directeur du Centre pour 
+ la Sécurité Nationale\, remet en cause les actions de Bond et l’existe
+ nce même du MI6\, dirigé par M. Bond persuade Moneypenny et Q de l’aid
+ er secrètement à localiser Madeleine Swann\, la fille de son vieil ennem
+ i\, Mr White\, qui pourrait détenir le moyen de détruire Spectre. Fille 
+ de tueur\, Madeleine comprend Bond mieux que personne… En s’approchant
+  du cœur de Spectre\, Bond va découvrir qu’il existe peut-être un ter
+ rible lien entre lui et le mystérieux ennemi qu’il traque…\n\n\nAffic
+ he : https://image.tmdb.org/t/p/w780/AwCpcShhgRqoVPWhOzs4JiI4dlK.jpg\n\nFi
+ che TMDB : https://www.themoviedb.org/movie/206647\n\nSéance relevée sur
+  AlloCiné.\nDonnées fournies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/AwCpcShhgRqoVPWhOzs4JiI4dlK.jpg
@@ -392,7 +393,7 @@ DTSTAMP:20270124T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:LOVEBIRDS
-DESCRIPTION:LOVEBIRDS\n(1.0)\n\nAnimation\, Comédie\n𝟭𝗵𝟮𝟴\n\nF
+DESCRIPTION:LOVEBIRDS\n(0.9)\n\nAnimation\, Comédie\n𝟭𝗵𝟮𝟴\n\nF
  rance\n(French)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶
  𝗼𝗻𝗮𝗹𝗲 : 27 janvier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿𝘀 : Hélène Blanchard\, Laurent Bru\n𝗦𝗰𝗲𝗻𝗮
@@ -420,7 +421,7 @@ DTSTAMP:20270124T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Melody pour un ours
-DESCRIPTION:Melody pour un ours\n(1.1)\n\nAventure\, Familial\n\nFrance\n(F
+DESCRIPTION:Melody pour un ours\n(1.2)\n\nAventure\, Familial\n\nFrance\n(F
  rench)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻
  𝗮𝗹𝗲 : 10 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂
  𝗿 : Gilles de Maistre\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Gilles de Mai
@@ -453,11 +454,11 @@ DTSTAMP:20270125T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Casino
-DESCRIPTION:Casino\n(11.9)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
+DESCRIPTION:Casino\n(10.9)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
  nited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿
  𝗶𝗾𝘂𝗲 : 13 mars 1996\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
- 𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Nicholas Pi
- leggi\, Martin Scorsese\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 
+ 𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Martin Scor
+ sese\, Nicholas Pileggi\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 
  : Robert Richardson\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Universal 
  Pictures\, Syalis DA\, Légende Films\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n-
   Robert De Niro\n- Sharon Stone\n- Joe Pesci\n- James Woods\n- Don Rickles
@@ -487,7 +488,7 @@ DTSTAMP:20270128T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Les Infiltrés
-DESCRIPTION:The Departed\n(22.1)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
+DESCRIPTION:The Departed\n(21.4)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
  𝟭\n\nHong Kong SAR China\, United States\n(English\, Cantonese)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 29 novembr
  e 2006\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n
@@ -527,26 +528,26 @@ DTSTAMP:20270129T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Mourir peut attendre
-DESCRIPTION:No Time to Die\n(18.3)\n\nAction\, Thriller\, Aventure\n𝟮
+DESCRIPTION:No Time to Die\n(17.9)\n\nAction\, Thriller\, Aventure\n𝟮
  𝗵𝟰𝟯\n\nUnited Kingdom\, United States\n(English\, Russian\, Frenc
  h)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 6 
  octobre 2021\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Cary Joji F
- ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Phoebe Waller-Br
- idge\, Cary Joji Fukunaga\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
- 𝗲 : Linus Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Prod
- uctions\, Metro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel 
- Craig\n- Léa Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- B
- en Whishaw\n- Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Mag
- nussen\n- Christoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les se
- rvices secrets et coule des jours heureux en Jamaïque. Mais sa tranquilli
- té est de courte durée car son vieil ami Felix Leiter de la CIA débarqu
- e pour solliciter son aide : il s'agit de sauver un scientifique qui vient
-  d'être kidnappé. Mais la mission se révèle bien plus dangereuse que p
- révu et Bond se retrouve aux trousses d'un mystérieux ennemi détenant d
- e redoutables armes technologiques…\n\n\nAffiche : https://image.tmdb.or
- g/t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.the
- moviedb.org/movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées four
- nies par The Movie Database (TMDB)
+ ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Cary Joji Fukunaga\, Neal Purv
+ is\, Robert Wade\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Linus
+  Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Productions\, Me
+ tro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel Craig\n- Lé
+ a Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- Ben Whishaw\n
+ - Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Magnussen\n- Ch
+ ristoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les services secre
+ ts et coule des jours heureux en Jamaïque. Mais sa tranquillité est de c
+ ourte durée car son vieil ami Felix Leiter de la CIA débarque pour solli
+ citer son aide : il s'agit de sauver un scientifique qui vient d'être kid
+ nappé. Mais la mission se révèle bien plus dangereuse que prévu et Bon
+ d se retrouve aux trousses d'un mystérieux ennemi détenant de redoutable
+ s armes technologiques…\n\n\nAffiche : https://image.tmdb.org/t/p/w780/q
+ seURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.themoviedb.org/
+ movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées fournies par The
+  Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg
@@ -560,7 +561,7 @@ DTSTAMP:20270204T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Shutter Island
-DESCRIPTION:Shutter Island\n(23.6)\n\nDrame\, Thriller\, Mystère\n𝟮𝗵
+DESCRIPTION:Shutter Island\n(24.7)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
  𝟭𝟴\n\nUnited States\n(English\, German)\n𝗦𝗼𝗿𝘁𝗶𝗲 
  𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 fevrier 2010\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮
@@ -586,6 +587,6 @@ IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/fQ0vGVTtxjCdAJnxwPZ88O3Wzrh.jpg
 ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/fQ0vGVTtxjCdAJnxw
  PZ88O3Wzrh.jpg
-CATEGORIES:Drame,Thriller,Mystère
+CATEGORIES:Thriller,Mystère,Crime
 END:VEVENT
 END:VCALENDAR
