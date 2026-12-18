@@ -11,46 +11,12 @@ X-WR-CALDESC:Sorties en salles en France. Données fournies par The Movie D
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:event-1887@calendrier-cine-fr
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Marie-Antoinette
-DESCRIPTION:Marie Antoinette\n(6.6)\n\nDrame\, Histoire\n𝟮𝗵𝟬𝟯\n
- \nJapan\, United States\, France\n(English\, French\, Latin)\n𝗦𝗼𝗿
- 𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 mai 2006\n\n
- 𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sofia Coppola\n𝗦𝗰𝗲
- 𝗻𝗮𝗿𝗶𝗼 : Sofia Coppola\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽
- 𝗵𝗶𝗲 : Lance Acord\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Pri
- cel\, Columbia Pictures\, American Zoetrope\n\n𝗔𝗰𝘁𝗲𝘂𝗿
- 𝘀 :\n- Kirsten Dunst\n- Jason Schwartzman\n- Steve Coogan\n- Judy Davis
- \n- Rip Torn\n- Asia Argento\n- Molly Shannon\n- Shirley Henderson\n- Rose
-  Byrne\n- Mary Nighy\n- Danny Huston\n- Marianne Faithfull\n\n\nÉvocation
-  de la vie de la reine d'origine autrichienne\, épouse mal-aimée de Loui
- s XVI\, guillotinée en 1793. Au sortir de l'adolescence\, une jeune fille
-  découvre un monde hostile et codifié\, un univers frivole où chacun ob
- serve et juge l'autre sans aménité. Mariée à un homme maladroit qui la
-  délaisse\, elle est rapidement lassée par les devoirs de représentatio
- n qu'on lui impose. Elle s'évade dans l'ivresse de la fête et les plaisi
- rs des sens pour réinventer un monde à elle. Y a-t-il un prix à payer 
- à chercher le bonheur que certains vous refusent ?\n\n\nAffiche : https:/
- /image.tmdb.org/t/p/w780/gyZQYEbG4ske29Uh8EO3JFrxq8e.jpg\n\nFiche TMDB : h
- ttps://www.themoviedb.org/movie/1887\n\nSéance relevée sur AlloCiné.\nD
- onnées fournies par The Movie Database (TMDB)
-TRANSP:TRANSPARENT
-IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/gyZQYEbG4ske29Uh8EO3JFrxq8e.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/gyZQYEbG4ske29Uh8
- EO3JFrxq8e.jpg
-CATEGORIES:Drame,Histoire
-END:VEVENT
-BEGIN:VEVENT
 UID:event-1613021@calendrier-cine-fr
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:Camembert
-DESCRIPTION:Camembert\n(2.9)\n\nComédie\n𝟭𝗵𝟯𝟮\n\nFrance\n(Fren
+DESCRIPTION:Camembert\n(3.1)\n\nComédie\n𝟭𝗵𝟯𝟮\n\nFrance\n(Fren
  ch)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 4
   octobre 2024\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Matthi
  eu Rumani\, Nicolas Slomka\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Matthieu Ru
@@ -84,36 +50,38 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/6SXZREznWh5vAQCcn
 CATEGORIES:Comédie
 END:VEVENT
 BEGIN:VEVENT
-UID:event-313369@calendrier-cine-fr
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:La La Land
-DESCRIPTION:La La Land\n(24.7 ↗︎)\n\nComédie\, Drame\, Romance\n𝟮
- 𝗵𝟬𝟴\n\nUnited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵
- 𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 25 janvier 2017\n\n𝗥𝗲𝗮𝗹
- 𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Damien Chazelle\n𝗦𝗰𝗲𝗻𝗮𝗿
- 𝗶𝗼 : Damien Chazelle\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
- 𝗲 : Linus Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Summit E
- ntertainment\, Gilbert Films\, Impostor Pictures\n\n𝗔𝗰𝘁𝗲𝘂
- 𝗿𝘀 :\n- Ryan Gosling\n- Emma Stone\n- John Legend\n- Rosemarie DeWit
- t\n- Finn Wittrock\n- Callie Hernandez\n- Sonoya Mizuno\n- Jessica Rothe\n
- - Tom Everett Scott\n- Josh Pence\n- J.K. Simmons\n- Amiée Conn\n\n\nAu c
- œur de Los Angeles\, une actrice en devenir prénommée Mia sert des caf
- és entre deux auditions. De son côté\, Sebastian\, passionné de jazz\,
-  joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deu
- x sont bien loin de la vie rêvée à laquelle ils aspirent… Le destin v
- a réunir ces doux rêveurs\, mais leur coup de foudre résistera-t-il aux
-  tentations\, aux déceptions\, et à la vie trépidante d’Hollywood ?\n
- \n\nAffiche : https://image.tmdb.org/t/p/w780/5KIj6aioW1UtUT1IV0qqW5iZbNH.
- jpg\n\nFiche TMDB : https://www.themoviedb.org/movie/313369\n\nSéance rel
- evée sur AlloCiné.\nDonnées fournies par The Movie Database (TMDB)
+UID:event-1887@calendrier-cine-fr
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Marie-Antoinette
+DESCRIPTION:Marie Antoinette\n(6.2)\n\nDrame\, Histoire\n𝟮𝗵𝟬𝟯\n
+ \nJapan\, United States\, France\n(English\, French\, Latin)\n𝗦𝗼𝗿
+ 𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 mai 2006\n\n
+ 𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sofia Coppola\n𝗦𝗰𝗲
+ 𝗻𝗮𝗿𝗶𝗼 : Sofia Coppola\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽
+ 𝗵𝗶𝗲 : Lance Acord\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Pri
+ cel\, Columbia Pictures\, American Zoetrope\n\n𝗔𝗰𝘁𝗲𝘂𝗿
+ 𝘀 :\n- Kirsten Dunst\n- Jason Schwartzman\n- Steve Coogan\n- Judy Davis
+ \n- Rip Torn\n- Asia Argento\n- Molly Shannon\n- Shirley Henderson\n- Rose
+  Byrne\n- Mary Nighy\n- Danny Huston\n- Marianne Faithfull\n\n\nÉvocation
+  de la vie de la reine d'origine autrichienne\, épouse mal-aimée de Loui
+ s XVI\, guillotinée en 1793. Au sortir de l'adolescence\, une jeune fille
+  découvre un monde hostile et codifié\, un univers frivole où chacun ob
+ serve et juge l'autre sans aménité. Mariée à un homme maladroit qui la
+  délaisse\, elle est rapidement lassée par les devoirs de représentatio
+ n qu'on lui impose. Elle s'évade dans l'ivresse de la fête et les plaisi
+ rs des sens pour réinventer un monde à elle. Y a-t-il un prix à payer 
+ à chercher le bonheur que certains vous refusent ?\n\n\nAffiche : https:/
+ /image.tmdb.org/t/p/w780/gyZQYEbG4ske29Uh8EO3JFrxq8e.jpg\n\nFiche TMDB : h
+ ttps://www.themoviedb.org/movie/1887\n\nSéance relevée sur AlloCiné.\nD
+ onnées fournies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/5KIj6aioW1UtUT1IV0qqW5iZbNH.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/5KIj6aioW1UtUT1IV
- 0qqW5iZbNH.jpg
-CATEGORIES:Comédie,Drame,Romance
+ t/p/w780/gyZQYEbG4ske29Uh8EO3JFrxq8e.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/gyZQYEbG4ske29Uh8
+ EO3JFrxq8e.jpg
+CATEGORIES:Drame,Histoire
 END:VEVENT
 BEGIN:VEVENT
 UID:event-1300926@calendrier-cine-fr
@@ -121,7 +89,7 @@ DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Angry Birds : La grande envolée
-DESCRIPTION:The Angry Birds Movie 3\n(23.3 ↑︎)\n\nAventure\, Animation\
+DESCRIPTION:The Angry Birds Movie 3\n(25.7 ↑︎)\n\nAventure\, Animation\
  , Comédie\, Familial\, Science-Fiction\n𝟭𝗵𝟯𝟲\n\nFinland\, Jap
  an\, United States\, India\, Hong Kong SAR China\, United Kingdom\n(Englis
  h)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮
@@ -150,12 +118,12 @@ DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Quantum of Solace
-DESCRIPTION:Quantum of Solace\n(11.8)\n\nAventure\, Action\, Thriller\n𝟭
+DESCRIPTION:Quantum of Solace\n(11.5)\n\nAventure\, Action\, Thriller\n𝟭
  𝗵𝟰𝟳\n\nUnited Kingdom\, United States\n(English\, Spanish\, Itali
  an)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 3
  1 octobre 2008\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Marc Fors
- ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Paul Haggis\, Neal Purvis\, Robert
-  Wade\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
+ ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Paul Haggis\, Neal P
+ urvis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
  \, Josh Bleibtreu\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Producti
  ons\, Metro-Goldwyn-Mayer\, Columbia Pictures\n\n𝗔𝗰𝘁𝗲𝘂𝗿
  𝘀 :\n- Daniel Craig\n- Olga Kurylenko\n- Mathieu Amalric\n- Judi Dench\
@@ -190,7 +158,7 @@ DTSTAMP:20270112T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Taxi Driver
-DESCRIPTION:Taxi Driver\n(17.4)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
+DESCRIPTION:Taxi Driver\n(18.7)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
  d States\n(English\, Spanish)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 2 juin 1976\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Paul Sc
@@ -220,7 +188,7 @@ DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Skyfall
-DESCRIPTION:Skyfall\n(17.0)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Skyfall\n(15.6)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟯\n\nUnited Kingdom\, United States\n(English)\n𝗦𝗼𝗿𝘁𝗶
  𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 26 octobre 2012\n\n𝗥
  𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦𝗰𝗲𝗻
@@ -257,7 +225,7 @@ DTSTAMP:20270116T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Somnambule
-DESCRIPTION:Somnambule\n(1.0 →︎)\n\nComédie\n\nFrance\n(French)\n𝗔
+DESCRIPTION:Somnambule\n(1.5 ↗︎)\n\nComédie\n\nFrance\n(French)\n𝗔
  𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 :
   3 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Tarek Bo
  udali\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Tarek Boudali\n𝗣𝗵𝗼𝘁
@@ -288,7 +256,7 @@ DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Les Affranchis
-DESCRIPTION:GoodFellas\n(26.1)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
+DESCRIPTION:GoodFellas\n(26.4)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
   States\n(English\, Italian)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 12 septembre 1990\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 :
@@ -323,7 +291,7 @@ DTSTAMP:20270121T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Spectre
-DESCRIPTION:Spectre\n(14.6)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Spectre\n(14.1)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟴\n\nUnited Kingdom\, United States\n(English\, French\, Spanish)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 10 novembr
  e 2015\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦
@@ -390,7 +358,7 @@ DTSTAMP:20270124T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Melody pour un ours
-DESCRIPTION:Melody pour un ours\n(1.4)\n\nAventure\, Familial\n\nFrance\n(F
+DESCRIPTION:Melody pour un ours\n(1.2)\n\nAventure\, Familial\n\nFrance\n(F
  rench)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻
  𝗮𝗹𝗲 : 10 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂
  𝗿 : Gilles de Maistre\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Gilles de Mai
@@ -418,105 +386,31 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/i8tzdEpSfZPYRoxta
 CATEGORIES:Aventure,Familial
 END:VEVENT
 BEGIN:VEVENT
-UID:event-524@calendrier-cine-fr
-DTSTAMP:20270125T000000Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
-SUMMARY:Casino
-DESCRIPTION:Casino\n(11.8)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
- nited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿
- 𝗶𝗾𝘂𝗲 : 13 mars 1996\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
- 𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Nicholas Pi
- leggi\, Martin Scorsese\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 
- : Robert Richardson\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Universal 
- Pictures\, Syalis DA\, Légende Films\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n-
-  Robert De Niro\n- Sharon Stone\n- Joe Pesci\n- James Woods\n- Don Rickles
- \n- Alan King\n- Kevin Pollak\n- L.Q. Jones\n- Dick Smothers\n- Frank Vinc
- ent\n- John Bloom\n- Pasquale Cajano\n\n\nDans les années soixante-dix à
-  Las Vegas\, Ace Rothstein dirige d'une main de fer l'hôtel-casino Tangie
- rs\, financé en sous-main par le puissant syndicat des camionneurs. Le Ta
- ngiers est l'un des casinos les plus prospères de la ville et Ace est dev
- enu le grand manitou de Las Vegas\, secondé par son ami d'enfance\, Nicky
-  Santoro. Impitoyable avec les tricheurs\, Rothstein se laisse un jour sé
- duire par une virtuose de l'arnaque d'une insolente beauté\, Ginger McKen
- na. Amoureux\, il lui ouvre les portes de son paradis et l'épouse. Ses en
- nuis commencent alors.\n\n\nAffiche : https://image.tmdb.org/t/p/w780/4a0I
- 37pYcdFY6HeutalHQTGs0sl.jpg\n\nFiche TMDB : https://www.themoviedb.org/mov
- ie/524\n\nSéance relevée sur AlloCiné.\nDonnées fournies par The Movie
-  Database (TMDB)
-TRANSP:TRANSPARENT
-IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/4a0I37pYcdFY6HeutalHQTGs0sl.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/4a0I37pYcdFY6Heut
- alHQTGs0sl.jpg
-CATEGORIES:Crime,Drame
-END:VEVENT
-BEGIN:VEVENT
-UID:event-1422@calendrier-cine-fr
-DTSTAMP:20270128T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Les Infiltrés
-DESCRIPTION:The Departed\n(21.0)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
- 𝟭\n\nHong Kong SAR China\, United States\n(English\, Cantonese)\n𝗦
- 𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 29 novembr
- e 2006\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n
- 𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : William Monahan\n𝗣𝗵𝗼𝘁𝗼
- 𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Michael Ballhaus\n𝗣𝗿𝗼𝗱𝘂𝗰
- 𝘁𝗶𝗼𝗻 : Warner Bros. Pictures\, Plan B Entertainment\, Initial 
- Entertainment Group\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Leonardo DiCaprio
- \n- Matt Damon\n- Jack Nicholson\n- Mark Wahlberg\n- Martin Sheen\n- Ray W
- instone\n- Vera Farmiga\n- Anthony Anderson\n- Alec Baldwin\n- Kevin Corri
- gan\n- James Badge Dale\n- David O'Hara\n\n\nÀ Boston\, une lutte sans me
- rci oppose la police à la pègre irlandaise. Pour mettre fin au règne du
-  parrain Frank Costello\, la police infiltre son gang avec « un bleu 
- » issu des bas quartiers\, Billy Costigan. Tandis que Billy s’efforce d
- e gagner la confiance du malfrat vieillissant\, Colin Sullivan entre dans 
- la police au sein de l’Unité des Enquêtes Spéciales\, chargée d’é
- liminer Costello. Mais Colin fonctionne en « sous‑marin » et infor
- me Costello des opérations qui se trament contre lui. Risquant à tout mo
- ment d’être démasqués\, Billy et Colin sont contraints de mener une d
- ouble vie qui leur fait perdre leurs repères et leur identité. Traquenar
- ds et contre‑offensives s’enchaînent jusqu’au jour où chaque camp 
- réalise qu’il héberge une taupe. Une course contre la montre s’engag
- e entre les deux hommes avec un seul objectif : découvrir l’identité 
- de l’autre sous peine d’y laisser sa peau…\n\n\nAffiche : https://im
- age.tmdb.org/t/p/w780/xHeuF5zzlx1YxkULiz0mx1TMBJ7.jpg\n\nFiche TMDB : http
- s://www.themoviedb.org/movie/1422\n\nSéance relevée sur AlloCiné.\nDonn
- ées fournies par The Movie Database (TMDB)
-TRANSP:TRANSPARENT
-IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/xHeuF5zzlx1YxkULiz0mx1TMBJ7.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/xHeuF5zzlx1YxkULi
- z0mx1TMBJ7.jpg
-CATEGORIES:Drame,Thriller,Crime
-END:VEVENT
-BEGIN:VEVENT
 UID:event-370172@calendrier-cine-fr
-DTSTAMP:20270129T000000Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 SUMMARY:Mourir peut attendre
-DESCRIPTION:No Time to Die\n(17.2)\n\nAction\, Thriller\, Aventure\n𝟮
+DESCRIPTION:No Time to Die\n(17.0)\n\nAction\, Thriller\, Aventure\n𝟮
  𝗵𝟰𝟯\n\nUnited Kingdom\, United States\n(English\, Russian\, Frenc
  h)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 6 
  octobre 2021\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Cary Joji F
- ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Phoebe Waller-Br
- idge\, Neal Purvis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Lin
- us Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Productions\, 
- Metro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel Craig\n- L
- éa Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- Ben Whishaw
- \n- Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Magnussen\n- 
- Christoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les services sec
- rets et coule des jours heureux en Jamaïque. Mais sa tranquillité est de
-  courte durée car son vieil ami Felix Leiter de la CIA débarque pour sol
- liciter son aide : il s'agit de sauver un scientifique qui vient d'être k
- idnappé. Mais la mission se révèle bien plus dangereuse que prévu et B
- ond se retrouve aux trousses d'un mystérieux ennemi détenant de redoutab
- les armes technologiques…\n\n\nAffiche : https://image.tmdb.org/t/p/w780
- /qseURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.themoviedb.or
- g/movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées fournies par T
- he Movie Database (TMDB)
+ ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Cary Joji Fukunaga\, Neal Purv
+ is\, Robert Wade\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Linus
+  Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Productions\, Me
+ tro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel Craig\n- Lé
+ a Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- Ben Whishaw\n
+ - Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Magnussen\n- Ch
+ ristoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les services secre
+ ts et coule des jours heureux en Jamaïque. Mais sa tranquillité est de c
+ ourte durée car son vieil ami Felix Leiter de la CIA débarque pour solli
+ citer son aide : il s'agit de sauver un scientifique qui vient d'être kid
+ nappé. Mais la mission se révèle bien plus dangereuse que prévu et Bon
+ d se retrouve aux trousses d'un mystérieux ennemi détenant de redoutable
+ s armes technologiques…\n\n\nAffiche : https://image.tmdb.org/t/p/w780/q
+ seURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.themoviedb.org/
+ movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées fournies par The
+  Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg
@@ -530,7 +424,7 @@ DTSTAMP:20270204T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Shutter Island
-DESCRIPTION:Shutter Island\n(23.5)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
+DESCRIPTION:Shutter Island\n(23.6)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
  𝟭𝟴\n\nUnited States\n(English\, German)\n𝗦𝗼𝗿𝘁𝗶𝗲 
  𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 fevrier 2010\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮
