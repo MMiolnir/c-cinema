@@ -12,11 +12,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:event-1613021@calendrier-cine-fr
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 SUMMARY:Camembert
-DESCRIPTION:Camembert\n(3.5)\n\nComédie\n𝟭𝗵𝟯𝟮\n\nFrance\n(Fren
+DESCRIPTION:Camembert\n(3.2)\n\nComédie\n𝟭𝗵𝟯𝟮\n\nFrance\n(Fren
  ch)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 4
   octobre 2024\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿𝘀 : Matthi
  eu Rumani\, Nicolas Slomka\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Matthieu Ru
@@ -50,46 +50,17 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/6SXZREznWh5vAQCcn
 CATEGORIES:Comédie
 END:VEVENT
 BEGIN:VEVENT
-UID:event-1300926@calendrier-cine-fr
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Angry Birds : La grande envolée
-DESCRIPTION:The Angry Birds Movie 3\n(25.1 ↑︎)\n\nAventure\, Animation\
- , Comédie\, Familial\, Science-Fiction\n𝟭𝗵𝟯𝟲\n\nFinland\, Jap
- an\, United States\, India\, Hong Kong SAR China\, United Kingdom\n(Englis
- h)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮
- 𝗹𝗲 : 23 decembre 2026\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂
- 𝗿 : John Rice\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Thurop Van Orman\n
- 𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Rovio Animation\, Sega of Ameri
- ca\, Flywheel Media\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Jason Sudeikis\n-
-  Josh Gad\n- Rachel Bloom\n- Emma Myers\n- Walker Scobell\n- Danny McBride
- \n- Marcello Hernández\n- Tim Robinson\n- Anna Cathcart\n- Maitreyi Ramak
- rishnan\n- Nikki Glaser\n- Psalm West\n\n\nEn cette période de fêtes de 
- fin d’année\, un Angry Bird va devoir relever son plus grand défi : su
- rvivre à la paternité… tout en sauvant le monde !.\n\n\nAffiche : http
- s://image.tmdb.org/t/p/w780/fzbkRRQYPfDn5iWHGo4rKFpyDXg.jpg\n\nFiche TMDB 
- : https://www.themoviedb.org/movie/1300926\n\nSéance relevée sur AlloCin
- é.\nDonnées fournies par The Movie Database (TMDB)
-TRANSP:TRANSPARENT
-IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/fzbkRRQYPfDn5iWHGo4rKFpyDXg.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/fzbkRRQYPfDn5iWHG
- o4rKFpyDXg.jpg
-CATEGORIES:Aventure,Animation,Comédie,Familial,Science-Fiction
-END:VEVENT
-BEGIN:VEVENT
 UID:event-10764@calendrier-cine-fr
 DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Quantum of Solace
-DESCRIPTION:Quantum of Solace\n(11.0)\n\nAventure\, Action\, Thriller\n𝟭
+DESCRIPTION:Quantum of Solace\n(10.4)\n\nAventure\, Action\, Thriller\n𝟭
  𝗵𝟰𝟳\n\nUnited Kingdom\, United States\n(English\, Spanish\, Itali
  an)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 3
  1 octobre 2008\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Marc Fors
- ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Paul Haggis\, Neal Purvis\, Robert
-  Wade\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
+ ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Paul Haggis\, Neal P
+ urvis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
  \, Josh Bleibtreu\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Producti
  ons\, Metro-Goldwyn-Mayer\, Columbia Pictures\n\n𝗔𝗰𝘁𝗲𝘂𝗿
  𝘀 :\n- Daniel Craig\n- Olga Kurylenko\n- Mathieu Amalric\n- Judi Dench\
@@ -124,7 +95,7 @@ DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Le Faux Soir
-DESCRIPTION:Le Faux Soir\n(1.4 ↗︎)\n\nDrame\, Histoire\n𝟮𝗵𝟭
+DESCRIPTION:Le Faux Soir\n(1.3 →︎)\n\nDrame\, Histoire\n𝟮𝗵𝟭
  𝟮\n\nFrance\, Belgium\n(French)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶
  𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 13 janvier 2027\n\n𝗥𝗲
  𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Michaël R. Roskam\n𝗦𝗰𝗲
@@ -158,7 +129,7 @@ DTSTAMP:20270112T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Taxi Driver
-DESCRIPTION:Taxi Driver\n(16.7)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
+DESCRIPTION:Taxi Driver\n(16.0)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
  d States\n(English\, Spanish)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 2 juin 1976\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Paul Sc
@@ -188,7 +159,7 @@ DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Skyfall
-DESCRIPTION:Skyfall\n(14.1)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Skyfall\n(14.0)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟯\n\nUnited Kingdom\, United States\n(English)\n𝗦𝗼𝗿𝘁𝗶
  𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 26 octobre 2012\n\n𝗥
  𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦𝗰𝗲𝗻
@@ -257,7 +228,7 @@ DTSTAMP:20270116T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Somnambule
-DESCRIPTION:Somnambule\n(1.7 ↗︎)\n\nComédie\n\nFrance\n(French)\n𝗔
+DESCRIPTION:Somnambule\n(1.7 ↑︎)\n\nComédie\n\nFrance\n(French)\n𝗔
  𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 :
   3 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Tarek Bo
  udali\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Tarek Boudali\n𝗣𝗵𝗼𝘁
@@ -288,7 +259,7 @@ DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Les Affranchis
-DESCRIPTION:GoodFellas\n(25.2)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
+DESCRIPTION:GoodFellas\n(24.4)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
   States\n(English\, Italian)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 12 septembre 1990\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 :
@@ -323,7 +294,7 @@ DTSTAMP:20270121T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Spectre
-DESCRIPTION:Spectre\n(13.1)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Spectre\n(13.8)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟴\n\nUnited Kingdom\, United States\n(English\, French\, Spanish)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 10 novembr
  e 2015\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦
@@ -423,7 +394,7 @@ DTSTAMP:20270125T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Casino
-DESCRIPTION:Casino\n(10.4)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
+DESCRIPTION:Casino\n(10.5)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
  nited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿
  𝗶𝗾𝘂𝗲 : 13 mars 1996\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
  𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Nicholas Pi
@@ -457,7 +428,7 @@ DTSTAMP:20270128T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Les Infiltrés
-DESCRIPTION:The Departed\n(21.4)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
+DESCRIPTION:The Departed\n(20.1)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
  𝟭\n\nHong Kong SAR China\, United States\n(English\, Cantonese)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 29 novembr
  e 2006\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n
@@ -497,26 +468,26 @@ DTSTAMP:20270129T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Mourir peut attendre
-DESCRIPTION:No Time to Die\n(15.9)\n\nAction\, Thriller\, Aventure\n𝟮
+DESCRIPTION:No Time to Die\n(15.5)\n\nAction\, Thriller\, Aventure\n𝟮
  𝗵𝟰𝟯\n\nUnited Kingdom\, United States\n(English\, Russian\, Frenc
  h)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 6 
  octobre 2021\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Cary Joji F
- ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Cary Joji Fukunaga\, Neal Purv
- is\, Robert Wade\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Linus
-  Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Productions\, Me
- tro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel Craig\n- Lé
- a Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- Ben Whishaw\n
- - Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Magnussen\n- Ch
- ristoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les services secre
- ts et coule des jours heureux en Jamaïque. Mais sa tranquillité est de c
- ourte durée car son vieil ami Felix Leiter de la CIA débarque pour solli
- citer son aide : il s'agit de sauver un scientifique qui vient d'être kid
- nappé. Mais la mission se révèle bien plus dangereuse que prévu et Bon
- d se retrouve aux trousses d'un mystérieux ennemi détenant de redoutable
- s armes technologiques…\n\n\nAffiche : https://image.tmdb.org/t/p/w780/q
- seURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.themoviedb.org/
- movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées fournies par The
-  Movie Database (TMDB)
+ ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Phoebe Waller-Br
+ idge\, Cary Joji Fukunaga\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
+ 𝗲 : Linus Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Prod
+ uctions\, Metro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel 
+ Craig\n- Léa Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- B
+ en Whishaw\n- Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Mag
+ nussen\n- Christoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les se
+ rvices secrets et coule des jours heureux en Jamaïque. Mais sa tranquilli
+ té est de courte durée car son vieil ami Felix Leiter de la CIA débarqu
+ e pour solliciter son aide : il s'agit de sauver un scientifique qui vient
+  d'être kidnappé. Mais la mission se révèle bien plus dangereuse que p
+ révu et Bond se retrouve aux trousses d'un mystérieux ennemi détenant d
+ e redoutables armes technologiques…\n\n\nAffiche : https://image.tmdb.or
+ g/t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.the
+ moviedb.org/movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées four
+ nies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg
@@ -530,12 +501,12 @@ DTSTAMP:20270131T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:L'Âge de Glace : Le Réveil du Volcan
-DESCRIPTION:Ice Age: Boiling Point\n(12.6 ↘︎)\n\nAventure\, Animation\,
+DESCRIPTION:Ice Age: Boiling Point\n(12.0 ↘︎)\n\nAventure\, Animation\,
   Familial\, Comédie\n𝟭𝗵𝟮𝟴\n\nUnited States\n(English)\n𝗔
  𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 :
   3 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : John Don
- kin\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Michael Berg\, Ray DeLaurentis\, W
- illiam Schifrin\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : 20th Century A
+ kin\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Ray DeLaurentis\, William Schifrin
+ \, Michael Berg\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : 20th Century A
  nimation\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Ray Romano\n- John Leguizamo
  \n- Denis Leary\n- Simon Pegg\n- Queen Latifah\n- Ashley Park\n- Josh Peck
  \n- Vincent Tong\n- Adam Devine\n- Coco Jones\n- Chris Wedge\n- Kari Wahlg
@@ -559,7 +530,7 @@ DTSTAMP:20270204T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Shutter Island
-DESCRIPTION:Shutter Island\n(22.1)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
+DESCRIPTION:Shutter Island\n(22.0)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
  𝟭𝟴\n\nUnited States\n(English\, German)\n𝗦𝗼𝗿𝘁𝗶𝗲 
  𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 fevrier 2010\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮
