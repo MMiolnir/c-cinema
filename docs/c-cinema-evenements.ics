@@ -16,12 +16,12 @@ DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Quantum of Solace
-DESCRIPTION:Quantum of Solace\n(11.3)\n\nAventure\, Action\, Thriller\n𝟭
+DESCRIPTION:Quantum of Solace\n(10.8)\n\nAventure\, Action\, Thriller\n𝟭
  𝗵𝟰𝟳\n\nUnited Kingdom\, United States\n(English\, Spanish\, Itali
  an)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 3
  1 octobre 2008\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Marc Fors
- ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Paul Haggis\, Neal P
- urvis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
+ ter\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Neal Purvis\, Paul H
+ aggis\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Roberto Schaefer
  \, Josh Bleibtreu\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Producti
  ons\, Metro-Goldwyn-Mayer\, Columbia Pictures\n\n𝗔𝗰𝘁𝗲𝘂𝗿
  𝘀 :\n- Daniel Craig\n- Olga Kurylenko\n- Mathieu Amalric\n- Judi Dench\
@@ -49,6 +49,37 @@ IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
 ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/QvphhhQiHanVakuQT
  iXsEMe4cE.jpg
 CATEGORIES:Aventure,Action,Thriller
+END:VEVENT
+BEGIN:VEVENT
+UID:event-10757@calendrier-cine-fr
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:La famille indienne
+DESCRIPTION:कभी ख़ुशी कभी ग़म — K3G\n(5.9)\n\
+ nComédie\, Drame\n𝟯𝗵𝟯𝟬\n\nIndia\, United Kingdom\n(Hindi\, En
+ glish)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 
+ : 26 mai 2004\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Karan Joha
+ r\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Sheena Parikh\n𝗣𝗵𝗼𝘁𝗼
+ 𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Kiran Deohans\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁
+ 𝗶𝗼𝗻 : Dharma Productions\, Yash Raj Films\, British Film Commissi
+ on\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Amitabh Bachchan\n- Shahrukh Khan\
+ n- Hrithik Roshan\n- काजोल\n- Jaya Bachchan\n- करीना 
+ कपूर खान\n- रानी मुखर्जी\n- Farida Jal
+ al\n- Jugal Hansraj\n- Alok Nath\n- Kavesh Majmudar\n- Parzaan Dastur\n\n\
+ nYash et son épouse ont élevé leurs fils avec amour tout en leur inculq
+ uant le respect des traditions familiales. Ce que dit leur père\, Rahul e
+ t Rohan n'y dérogeraient sous aucun prétexte. Mais Rahul tombe amoureux 
+ de Anjali\, une jeune fille de Dehli.\n\n\nAffiche : https://image.tmdb.or
+ g/t/p/w780/bTDV0KLrVdjk1EwP4tpf976oIgt.jpg\n\nFiche TMDB : https://www.the
+ moviedb.org/movie/10757\n\nSéance relevée sur AlloCiné.\nDonnées fourn
+ ies par The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/bTDV0KLrVdjk1EwP4tpf976oIgt.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/bTDV0KLrVdjk1EwP4
+ tpf976oIgt.jpg
+CATEGORIES:Comédie,Drame
 END:VEVENT
 BEGIN:VEVENT
 UID:event-1090025@calendrier-cine-fr
@@ -90,7 +121,7 @@ DTSTAMP:20270112T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Taxi Driver
-DESCRIPTION:Taxi Driver\n(16.5)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
+DESCRIPTION:Taxi Driver\n(17.0)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
  d States\n(English\, Spanish)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 2 juin 1976\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Paul Sc
@@ -120,7 +151,7 @@ DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Skyfall
-DESCRIPTION:Skyfall\n(15.3)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Skyfall\n(16.3)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟯\n\nUnited Kingdom\, United States\n(English)\n𝗦𝗼𝗿𝘁𝗶
  𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 26 octobre 2012\n\n𝗥
  𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦𝗰𝗲𝗻
@@ -157,7 +188,7 @@ DTSTAMP:20270116T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Peau d'Homme
-DESCRIPTION:Peau d'Homme\n(0.8)\n\nComédie\, Fantastique\, Musique\n𝟭
+DESCRIPTION:Peau d'Homme\n(0.9)\n\nComédie\, Fantastique\, Musique\n𝟭
  𝗵𝟰𝟰\n\nFrance\, Belgium\n(French)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿
  𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 27 janvier 2027\n\n
  𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Léa Domenach\n𝗦𝗰𝗲
@@ -189,7 +220,7 @@ DTSTAMP:20270116T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Somnambule
-DESCRIPTION:Somnambule\n(2.5 ↑︎)\n\nComédie\n\nFrance\n(French)\n𝗔
+DESCRIPTION:Somnambule\n(2.8 ↑︎)\n\nComédie\n\nFrance\n(French)\n𝗔
  𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 :
   3 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Tarek Bo
  udali\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Tarek Boudali\n𝗣𝗵𝗼𝘁
@@ -220,7 +251,7 @@ DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Les Affranchis
-DESCRIPTION:GoodFellas\n(25.1)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
+DESCRIPTION:GoodFellas\n(26.8)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
   States\n(English\, Italian)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 12 septembre 1990\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 :
@@ -255,7 +286,7 @@ DTSTAMP:20270121T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Spectre
-DESCRIPTION:Spectre\n(13.7)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Spectre\n(13.4)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟴\n\nUnited Kingdom\, United States\n(English\, French\, Spanish)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 10 novembr
  e 2015\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦
@@ -287,6 +318,40 @@ IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
 ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/AwCpcShhgRqoVPWhO
  zs4JiI4dlK.jpg
 CATEGORIES:Action,Aventure,Thriller
+END:VEVENT
+BEGIN:VEVENT
+UID:event-1492198@calendrier-cine-fr
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Artificial
+DESCRIPTION:Artificial\n(15.3 ↗︎)\n\nDrame\, Comédie\n𝟮𝗵𝟮𝟬
+ \n\nItaly\, United Kingdom\, United States\n(English\, Russian)\n𝗔𝗩
+ 𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 27 
+ janvier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Luca Guadag
+ nino\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Simon Rich\n𝗣𝗵𝗼𝘁𝗼
+ 𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Malik Hassan Sayeed\n𝗣𝗿𝗼𝗱𝘂
+ 𝗰𝘁𝗶𝗼𝗻 : Heyday Films\, Jennifer Fox Productions\, Frenesy F
+ ilm\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Andrew Garfield\n- Iouri Borissov
+ \n- Jason Schwartzman\n- Cooper Koch\n- Cooper Hoffman\n- Monica Barbaro\n
+ - Billie Lourd\n- Zosia Mamet\n- Chris O'Dowd\n- Will Angus\n- Thaddea Gra
+ ham\n- Nicholas Hamilton\n\n\nEn novembre 2023\, en pleine explosion mondi
+ ale de l'intelligence artificielle\, le cofondateur d'OpenAI\, Ilya Sutske
+ ver\, s'est associé au conseil d'administration de l'entreprise pour pren
+ dre l'une des décisions marquantes qui ont profondément transformé l'en
+ treprise telle que nous la connaissons aujourd'hui : le licenciement de l'
+ actuel PDG\, Sam Altman. Cette décision controversée a provoqué une imm
+ ense vague de réactions négatives\, qui a finalement conduit au retour d
+ 'Altman cinq jours plus tard.\n\n\nAffiche : https://image.tmdb.org/t/p/w7
+ 80/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg\n\nFiche TMDB : https://www.themoviedb.
+ org/movie/1492198\n\nSéance relevée sur AlloCiné.\nDonnées fournies pa
+ r The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/tD4JOGcI5SSBKSFo4
+ coObYwRlxE.jpg
+CATEGORIES:Drame,Comédie
 END:VEVENT
 BEGIN:VEVENT
 UID:event-1172597@calendrier-cine-fr
@@ -322,26 +387,27 @@ DTSTAMP:20270124T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Melody pour un ours
-DESCRIPTION:Melody pour un ours\n(1.3)\n\nAventure\, Familial\n\nFrance\n(F
- rench)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻
- 𝗮𝗹𝗲 : 10 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂
- 𝗿 : Gilles de Maistre\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Gilles de Mai
- stre\, Prune de Maistre\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 
- : Marie Spencer\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Moana Films\, 
- Pathé\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Catherine Baillargeon\n- Jacob
-  Begin\n- Sean Bexton\n- Lucas Bravo\n- Cody Bayford\n- Ben Lindgren\n- Ol
- iver Ocampo\n- Dave Rose\n- Sophie-Thérèse Stone-Richards\n\n\n​À 14 
- ans\, Melody est envoyée chez son père qu’elle n’a encore jamais ren
- contré\, dans un refuge d’ours niché au cœur des forêts canadiennes.
-  Défenseur passionné des animaux sauvages\, cet homme lui est étranger\
- , tout comme le monde qui l’entoure\, mais sa rencontre avec Heaven\, un
-  ourson orphelin\, va tout bouleverser. En tissant un lien unique avec l
- ’ours et le refuge\, Melody trouve en elle un courage insoupçonné. Qua
- nd des chasseurs menacent les ours\, père et fille devront unir leurs for
- ces pour les protéger et devenir enfin une véritable famille.\n\n\nAffic
- he : https://image.tmdb.org/t/p/w780/i8tzdEpSfZPYRoxtaNELALfDRxY.jpg\n\nFi
- che TMDB : https://www.themoviedb.org/movie/1629127\n\nSéance relevée su
- r AlloCiné.\nDonnées fournies par The Movie Database (TMDB)
+DESCRIPTION:Melody pour un ours\n(1.3 →︎)\n\nAventure\, Familial\n𝟭
+ 𝗵𝟯𝟰\n\nFrance\, Belgium\, Canada\n(French)\n𝗔𝗩𝗣 - 𝘀
+ 𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 10 fevrier 202
+ 7\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Gilles de Maistre\n
+ 𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Gilles de Maistre\, Prune de Maistre\n
+ 𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Marie Spencer\n𝗣𝗿
+ 𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Moana Films\, Pathé\, Rêve Films\n\n
+ 𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Catherine Baillargeon\n- Jacob Begin\n- 
+ Sean Bexton\n- Lucas Bravo\n- Cody Bayford\n- Ben Lindgren\n- Oliver Ocamp
+ o\n- Dave Rose\n- Sophie-Thérèse Stone-Richards\n\n\n​À 14 ans\, Melo
+ dy est envoyée chez son père qu’elle n’a encore jamais rencontré\, 
+ dans un refuge d’ours niché au cœur des forêts canadiennes. Défenseu
+ r passionné des animaux sauvages\, cet homme lui est étranger\, tout com
+ me le monde qui l’entoure\, mais sa rencontre avec Heaven\, un ourson or
+ phelin\, va tout bouleverser. En tissant un lien unique avec l’ours et l
+ e refuge\, Melody trouve en elle un courage insoupçonné. Quand des chass
+ eurs menacent les ours\, père et fille devront unir leurs forces pour les
+  protéger et devenir enfin une véritable famille.\n\n\nAffiche : https:/
+ /image.tmdb.org/t/p/w780/i8tzdEpSfZPYRoxtaNELALfDRxY.jpg\n\nFiche TMDB : h
+ ttps://www.themoviedb.org/movie/1629127\n\nSéance relevée sur AlloCiné.
+ \nDonnées fournies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/i8tzdEpSfZPYRoxtaNELALfDRxY.jpg
@@ -355,7 +421,7 @@ DTSTAMP:20270125T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Casino
-DESCRIPTION:Casino\n(10.0)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
+DESCRIPTION:Casino\n(10.2)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
  nited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿
  𝗶𝗾𝘂𝗲 : 13 mars 1996\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
  𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Nicholas Pi
@@ -389,7 +455,7 @@ DTSTAMP:20270128T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Les Infiltrés
-DESCRIPTION:The Departed\n(21.4)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
+DESCRIPTION:The Departed\n(21.6)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
  𝟭\n\nHong Kong SAR China\, United States\n(English\, Cantonese)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 29 novembr
  e 2006\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n
@@ -429,7 +495,7 @@ DTSTAMP:20270129T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Mourir peut attendre
-DESCRIPTION:No Time to Die\n(15.1)\n\nAction\, Thriller\, Aventure\n𝟮
+DESCRIPTION:No Time to Die\n(15.6)\n\nAction\, Thriller\, Aventure\n𝟮
  𝗵𝟰𝟯\n\nUnited Kingdom\, United States\n(English\, Russian\, Frenc
  h)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 6 
  octobre 2021\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Cary Joji F
@@ -496,21 +562,21 @@ DTSTAMP:20270131T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:L'Âge de Glace : Le Réveil du Volcan
-DESCRIPTION:Ice Age: Boiling Point\n(13.8 ↘︎)\n\nAventure\, Animation\,
+DESCRIPTION:Ice Age: Boiling Point\n(13.3 ↘︎)\n\nAventure\, Animation\,
   Familial\, Comédie\n𝟭𝗵𝟮𝟴\n\nUnited States\n(English)\n𝗔
  𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 :
   3 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : John Don
  kin\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : 20th Century Animation\n\n
  𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Ray Romano\n- John Leguizamo\n- Denis Le
- ary\n- Simon Pegg\n- Queen Latifah\n- Ashley Park\n- Josh Peck\n- Vincent 
- Tong\n- Adam Devine\n- Coco Jones\n- Chris Wedge\n- Kari Wahlgren\n\n\nJai
- llissant d’un volcan en pleine éruption\, tous se lancent bientôt têt
- e baissée dans une nouvelle aventure déjantée au cours de laquelle\, en
- tre dinosaures et coulées de lave\, ils vont être amenés à arpenter de
- s recoins encore inexplorés du Monde perdu…\n\n\nAffiche : https://imag
- e.tmdb.org/t/p/w780/dGnt1FWXiTQLP7slc70e153Wr8M.jpg\n\nFiche TMDB : https:
- //www.themoviedb.org/movie/1384758\n\nSéance relevée sur AlloCiné.\nDon
- nées fournies par The Movie Database (TMDB)
+ ary\n- Simon Pegg\n- Dana Owens\n- Ashley Park\n- Josh Peck\n- Vincent Ton
+ g\n- Adam Devine\n- Coco Jones\n- Chris Wedge\n- Kari Wahlgren\n\n\nJailli
+ ssant d’un volcan en pleine éruption\, tous se lancent bientôt tête b
+ aissée dans une nouvelle aventure déjantée au cours de laquelle\, entre
+  dinosaures et coulées de lave\, ils vont être amenés à arpenter des r
+ ecoins encore inexplorés du Monde perdu…\n\n\nAffiche : https://image.t
+ mdb.org/t/p/w780/dGnt1FWXiTQLP7slc70e153Wr8M.jpg\n\nFiche TMDB : https://w
+ ww.themoviedb.org/movie/1384758\n\nSéance relevée sur AlloCiné.\nDonné
+ es fournies par The Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/dGnt1FWXiTQLP7slc70e153Wr8M.jpg
@@ -524,7 +590,7 @@ DTSTAMP:20270204T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Shutter Island
-DESCRIPTION:Shutter Island\n(22.6)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
+DESCRIPTION:Shutter Island\n(23.0)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
  𝟭𝟴\n\nUnited States\n(English\, German)\n𝗦𝗼𝗿𝘁𝗶𝗲 
  𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 fevrier 2010\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮
