@@ -11,12 +11,43 @@ X-WR-CALDESC:Sorties en salles en France. Données fournies par The Movie D
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:event-10757@calendrier-cine-fr
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:La famille indienne
+DESCRIPTION:कभी ख़ुशी कभी ग़म — K3G\n(7.1)\n\
+ nComédie\, Drame\n𝟯𝗵𝟯𝟬\n\nIndia\, United Kingdom\n(Hindi\, En
+ glish)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 
+ : 26 mai 2004\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Karan Joha
+ r\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Sheena Parikh\n𝗣𝗵𝗼𝘁𝗼
+ 𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Kiran Deohans\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁
+ 𝗶𝗼𝗻 : Dharma Productions\, Yash Raj Films\, British Film Commissi
+ on\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Amitabh Bachchan\n- Shahrukh Khan\
+ n- Hrithik Roshan\n- काजोल\n- Jaya Bachchan\n- करीना 
+ कपूर खान\n- रानी मुखर्जी\n- Farida Jal
+ al\n- Jugal Hansraj\n- Alok Nath\n- Kavesh Majmudar\n- Parzaan Dastur\n\n\
+ nYash et son épouse ont élevé leurs fils avec amour tout en leur inculq
+ uant le respect des traditions familiales. Ce que dit leur père\, Rahul e
+ t Rohan n'y dérogeraient sous aucun prétexte. Mais Rahul tombe amoureux 
+ de Anjali\, une jeune fille de Dehli.\n\n\nAffiche : https://image.tmdb.or
+ g/t/p/w780/bTDV0KLrVdjk1EwP4tpf976oIgt.jpg\n\nFiche TMDB : https://www.the
+ moviedb.org/movie/10757\n\nSéance relevée sur AlloCiné.\nDonnées fourn
+ ies par The Movie Database (TMDB)
+TRANSP:TRANSPARENT
+IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
+ t/p/w780/bTDV0KLrVdjk1EwP4tpf976oIgt.jpg
+ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/bTDV0KLrVdjk1EwP4
+ tpf976oIgt.jpg
+CATEGORIES:Comédie,Drame
+END:VEVENT
+BEGIN:VEVENT
 UID:event-10764@calendrier-cine-fr
 DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Quantum of Solace
-DESCRIPTION:Quantum of Solace\n(12.0)\n\nAventure\, Action\, Thriller\n𝟭
+DESCRIPTION:Quantum of Solace\n(11.7)\n\nAventure\, Action\, Thriller\n𝟭
  𝗵𝟰𝟳\n\nUnited Kingdom\, United States\n(English\, Spanish\, Itali
  an)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 3
  1 octobre 2008\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Marc Fors
@@ -51,43 +82,12 @@ ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/bKOyotUkapx8dZ2WO
 CATEGORIES:Aventure,Action,Thriller
 END:VEVENT
 BEGIN:VEVENT
-UID:event-10757@calendrier-cine-fr
-DTSTAMP:20270108T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:La famille indienne
-DESCRIPTION:कभी ख़ुशी कभी ग़म — K3G\n(6.5)\n\
- nComédie\, Drame\n𝟯𝗵𝟯𝟬\n\nIndia\, United Kingdom\n(Hindi\, En
- glish)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 
- : 26 mai 2004\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Karan Joha
- r\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Sheena Parikh\n𝗣𝗵𝗼𝘁𝗼
- 𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Kiran Deohans\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁
- 𝗶𝗼𝗻 : Dharma Productions\, Yash Raj Films\, British Film Commissi
- on\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Amitabh Bachchan\n- Shahrukh Khan\
- n- Hrithik Roshan\n- काजोल\n- Jaya Bachchan\n- करीना 
- कपूर खान\n- रानी मुखर्जी\n- Farida Jal
- al\n- Jugal Hansraj\n- Alok Nath\n- Kavesh Majmudar\n- Parzaan Dastur\n\n\
- nYash et son épouse ont élevé leurs fils avec amour tout en leur inculq
- uant le respect des traditions familiales. Ce que dit leur père\, Rahul e
- t Rohan n'y dérogeraient sous aucun prétexte. Mais Rahul tombe amoureux 
- de Anjali\, une jeune fille de Dehli.\n\n\nAffiche : https://image.tmdb.or
- g/t/p/w780/bTDV0KLrVdjk1EwP4tpf976oIgt.jpg\n\nFiche TMDB : https://www.the
- moviedb.org/movie/10757\n\nSéance relevée sur AlloCiné.\nDonnées fourn
- ies par The Movie Database (TMDB)
-TRANSP:TRANSPARENT
-IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
- t/p/w780/bTDV0KLrVdjk1EwP4tpf976oIgt.jpg
-ATTACH;FMTTYPE=image/jpeg:https://image.tmdb.org/t/p/w780/bTDV0KLrVdjk1EwP4
- tpf976oIgt.jpg
-CATEGORIES:Comédie,Drame
-END:VEVENT
-BEGIN:VEVENT
 UID:event-1090025@calendrier-cine-fr
 DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Le Faux Soir
-DESCRIPTION:Le Faux Soir\n(1.5 ↘︎)\n\nDrame\, Histoire\n𝟮𝗵𝟭
+DESCRIPTION:Le Faux Soir\n(2.0 →︎)\n\nDrame\, Histoire\n𝟮𝗵𝟭
  𝟮\n\nFrance\, Belgium\n(French)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶
  𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 13 janvier 2027\n\n𝗥𝗲
  𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Michaël R. Roskam\n𝗦𝗰𝗲
@@ -121,7 +121,7 @@ DTSTAMP:20270112T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Taxi Driver
-DESCRIPTION:Taxi Driver\n(18.0)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
+DESCRIPTION:Taxi Driver\n(21.8)\n\nCrime\, Drame\n𝟭𝗵𝟱𝟱\n\nUnite
  d States\n(English\, Spanish)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 2 juin 1976\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Paul Sc
@@ -151,7 +151,7 @@ DTSTAMP:20270114T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Skyfall
-DESCRIPTION:Skyfall\n(18.2)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Skyfall\n(18.1)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟯\n\nUnited Kingdom\, United States\n(English)\n𝗦𝗼𝗿𝘁𝗶
  𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 26 octobre 2012\n\n𝗥
  𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦𝗰𝗲𝗻
@@ -188,7 +188,7 @@ DTSTAMP:20270116T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Peau d'Homme
-DESCRIPTION:Peau d'Homme\n(0.8)\n\nComédie\, Fantastique\, Musique\n𝟭
+DESCRIPTION:Peau d'Homme\n(1.2)\n\nComédie\, Fantastique\, Musique\n𝟭
  𝗵𝟰𝟰\n\nFrance\, Belgium\n(French)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿
  𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 27 janvier 2027\n\n
  𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Léa Domenach\n𝗦𝗰𝗲
@@ -251,7 +251,7 @@ DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Les Affranchis
-DESCRIPTION:GoodFellas\n(26.4)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
+DESCRIPTION:GoodFellas\n(27.6)\n\nDrame\, Crime\n𝟮𝗵𝟮𝟭\n\nUnited
   States\n(English\, Italian)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁
  𝗼𝗿𝗶𝗾𝘂𝗲 : 12 septembre 1990\n\n𝗥𝗲𝗮𝗹𝗶𝘀
  𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 :
@@ -286,7 +286,7 @@ DTSTAMP:20270121T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Spectre
-DESCRIPTION:Spectre\n(14.4)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
+DESCRIPTION:Spectre\n(15.0)\n\nAction\, Aventure\, Thriller\n𝟮𝗵𝟮
  𝟴\n\nUnited Kingdom\, United States\n(English\, French\, Spanish)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 10 novembr
  e 2015\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Sam Mendes\n𝗦
@@ -325,7 +325,7 @@ DTSTAMP:20270122T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Artificial
-DESCRIPTION:Artificial\n(21.6 ↑︎)\n\nDrame\, Comédie\n𝟮𝗵𝟮𝟬
+DESCRIPTION:Artificial\n(22.3 ↑︎)\n\nDrame\, Comédie\n𝟮𝗵𝟮𝟬
  \n\nItaly\, United Kingdom\, United States\n(English\, Russian)\n𝗔𝗩
  𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 27 
  janvier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Luca Guadag
@@ -359,7 +359,7 @@ DTSTAMP:20270124T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:LOVEBIRDS
-DESCRIPTION:LOVEBIRDS\n(1.3)\n\nAnimation\, Comédie\n𝟭𝗵𝟮𝟴\n\nF
+DESCRIPTION:LOVEBIRDS\n(1.8)\n\nAnimation\, Comédie\n𝟭𝗵𝟮𝟴\n\nF
  rance\n(French)\n𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶
  𝗼𝗻𝗮𝗹𝗲 : 27 janvier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁
  𝗲𝘂𝗿𝘀 : Hélène Blanchard\, Laurent Bru\n𝗦𝗰𝗲𝗻𝗮
@@ -387,7 +387,7 @@ DTSTAMP:20270124T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Melody pour un ours
-DESCRIPTION:Melody pour un ours\n(1.6 →︎)\n\nAventure\, Familial\n𝟭
+DESCRIPTION:Melody pour un ours\n(1.7 ↗︎)\n\nAventure\, Familial\n𝟭
  𝗵𝟯𝟰\n\nFrance\, Belgium\, Canada\n(French)\n𝗔𝗩𝗣 - 𝘀
  𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 : 10 fevrier 202
  7\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Gilles de Maistre\n
@@ -421,11 +421,11 @@ DTSTAMP:20270125T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Casino
-DESCRIPTION:Casino\n(13.3)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
+DESCRIPTION:Casino\n(14.7)\n\nCrime\, Drame\n𝟮𝗵𝟱𝟴\n\nFrance\, U
  nited States\n(English)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿
  𝗶𝗾𝘂𝗲 : 13 mars 1996\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲
- 𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Nicholas Pi
- leggi\, Martin Scorsese\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 
+ 𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Martin Scor
+ sese\, Nicholas Pileggi\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 
  : Robert Richardson\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : Universal 
  Pictures\, Syalis DA\, Légende Films\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n-
   Robert De Niro\n- Sharon Stone\n- Joe Pesci\n- James Woods\n- Don Rickles
@@ -455,7 +455,7 @@ DTSTAMP:20270128T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Les Infiltrés
-DESCRIPTION:The Departed\n(20.5)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
+DESCRIPTION:The Departed\n(21.8)\n\nDrame\, Thriller\, Crime\n𝟮𝗵𝟯
  𝟭\n\nHong Kong SAR China\, United States\n(English\, Cantonese)\n𝗦
  𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 29 novembr
  e 2006\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n
@@ -495,26 +495,26 @@ DTSTAMP:20270129T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Mourir peut attendre
-DESCRIPTION:No Time to Die\n(16.7)\n\nAction\, Thriller\, Aventure\n𝟮
+DESCRIPTION:No Time to Die\n(16.6)\n\nAction\, Thriller\, Aventure\n𝟮
  𝗵𝟰𝟯\n\nUnited Kingdom\, United States\n(English\, Russian\, Frenc
  h)\n𝗦𝗼𝗿𝘁𝗶𝗲 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 6 
  octobre 2021\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Cary Joji F
- ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Robert Wade\, Phoebe Waller-Br
- idge\, Cary Joji Fukunaga\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶
- 𝗲 : Linus Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Prod
- uctions\, Metro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel 
- Craig\n- Léa Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- B
- en Whishaw\n- Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Mag
- nussen\n- Christoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les se
- rvices secrets et coule des jours heureux en Jamaïque. Mais sa tranquilli
- té est de courte durée car son vieil ami Felix Leiter de la CIA débarqu
- e pour solliciter son aide : il s'agit de sauver un scientifique qui vient
-  d'être kidnappé. Mais la mission se révèle bien plus dangereuse que p
- révu et Bond se retrouve aux trousses d'un mystérieux ennemi détenant d
- e redoutables armes technologiques…\n\n\nAffiche : https://image.tmdb.or
- g/t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.the
- moviedb.org/movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées four
- nies par The Movie Database (TMDB)
+ ukunaga\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Cary Joji Fukunaga\, Neal Purv
+ is\, Robert Wade\n𝗣𝗵𝗼𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝗶𝗲 : Linus
+  Sandgren\n𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 : EON Productions\, Me
+ tro-Goldwyn-Mayer\n\n𝗔𝗰𝘁𝗲𝘂𝗿𝘀 :\n- Daniel Craig\n- Lé
+ a Seydoux\n- Rami Malek\n- Lashana Lynch\n- Ralph Fiennes\n- Ben Whishaw\n
+ - Naomie Harris\n- Rory Kinnear\n- Jeffrey Wright\n- Billy Magnussen\n- Ch
+ ristoph Waltz\n- David Dencik\n\n\nJames Bond a quitté les services secre
+ ts et coule des jours heureux en Jamaïque. Mais sa tranquillité est de c
+ ourte durée car son vieil ami Felix Leiter de la CIA débarque pour solli
+ citer son aide : il s'agit de sauver un scientifique qui vient d'être kid
+ nappé. Mais la mission se révèle bien plus dangereuse que prévu et Bon
+ d se retrouve aux trousses d'un mystérieux ennemi détenant de redoutable
+ s armes technologiques…\n\n\nAffiche : https://image.tmdb.org/t/p/w780/q
+ seURFLjRBCqFCNCKmS2uwM9IOj.jpg\n\nFiche TMDB : https://www.themoviedb.org/
+ movie/370172\n\nSéance relevée sur AlloCiné.\nDonnées fournies par The
+  Movie Database (TMDB)
 TRANSP:TRANSPARENT
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://image.tmdb.org/
  t/p/w780/qseURFLjRBCqFCNCKmS2uwM9IOj.jpg
@@ -528,7 +528,7 @@ DTSTAMP:20270130T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Allez ma fille
-DESCRIPTION:Allez ma fille\n(0.6)\n\nComédie\, Drame\n\nFrance\n(French)\n
+DESCRIPTION:Allez ma fille\n(0.8)\n\nComédie\, Drame\n\nFrance\n(French)\n
  𝗔𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹
  𝗲 : 17 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : C
  hloé Jouannet\n𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 : Chloé Jouannet\, Adrie
@@ -562,7 +562,7 @@ DTSTAMP:20270131T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:L'Âge de Glace : Le Réveil du Volcan
-DESCRIPTION:Ice Age: Boiling Point\n(14.9 ↗︎)\n\nAventure\, Animation\,
+DESCRIPTION:Ice Age: Boiling Point\n(15.0 ↗︎)\n\nAventure\, Animation\,
   Familial\, Comédie\n𝟭𝗵𝟮𝟴\n\nUnited States\n(English)\n𝗔
  𝗩𝗣 - 𝘀𝗼𝗿𝘁𝗶𝗲 𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 :
   3 fevrier 2027\n\n𝗥𝗲𝗮𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : John Don
@@ -590,7 +590,7 @@ DTSTAMP:20270204T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Shutter Island
-DESCRIPTION:Shutter Island\n(26.2)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
+DESCRIPTION:Shutter Island\n(25.0)\n\nThriller\, Mystère\, Crime\n𝟮𝗵
  𝟭𝟴\n\nUnited States\n(English\, German)\n𝗦𝗼𝗿𝘁𝗶𝗲 
  𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 : 24 fevrier 2010\n\n𝗥𝗲𝗮
  𝗹𝗶𝘀𝗮𝘁𝗲𝘂𝗿 : Martin Scorsese\n𝗦𝗰𝗲𝗻𝗮
